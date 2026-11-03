@@ -17,6 +17,10 @@ classes: wide
 
 ## Selected working papers and work in progress
 
+- *Beyond Aggregate VARs: A Bayesian Benchmark for HANK Models*, with G. Koop and C. Matthes. [arXiv:2609.06827](https://arxiv.org/abs/2609.06827)
+- *Clustered Local Projections for Short and Ultra-Short Time Series — A Hierarchical Bayesian Framework*, with T. Clark. [arXiv:2608.04631](https://arxiv.org/abs/2608.04631)
+- *Soft-Noncrossing Bayesian Panel Quantile Regression for Measuring Climate Tail Risk*, with A. Poon and D. Zhu. [arXiv:2608.04664](https://arxiv.org/abs/2608.04664)
+- *Double Descent and Benign Overfitting in Macroeconomic Forecasting*, with A. Carriero and D. Pettenuzzo. [arXiv:2605.15358](https://arxiv.org/abs/2605.15358)
 - *Oil, Inflation Expectations, and Household Characteristics: A Nonlinear Heterogeneous Agent VAR Approach*, with C. Baumeister, P. Frank and G. Koop (draft coming soon)
 - *Bayesian Nonlinear Regression Using Sums of Simple Functions*. [arXiv:2312.01881](https://arxiv.org/abs/2312.01881)
-- *Hawks vs. Doves: ECB's Monetary Policy in Light of the Fed's Policy Stance*, with N. Hauzenberger and T. Zörner. [OeNB Working Paper 252](https://www.oenb.at/en/Publications/Economics/Working-Papers/2023/working-paper-252.html)
+- *Hawks vs. Doves: ECB's Monetary Policy in Light of the Fed's Policy Stance*, with N. Hauzenberger and T. Zörner. [OeNB Working Paper 252](https://www.oenb.at/dam/jcr:e87e5ea2-ceee-44f5-bce9-bcb0536ac1ae/wp-252.pdf)

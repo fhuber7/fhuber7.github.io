@@ -59,8 +59,8 @@ classes: wide
 
 ## Rankings
 
-- 3225 citations, 2577 citations since 2021, h-index: 31, i10-index: 67 (Google Scholar, September 2026)
-- Rank 613 (worldwide, last 10 years), Rank 59 (worldwide, 15 years or less), Rank 4 (Austria, last 10 years), Rank 9 (cohort of 2015) (IDEAS/RePEc, April 2026)
+- 3293 citations, 2645 citations since 2021, h-index: 31, i10-index: 68 (Google Scholar, November 2026)
+- Rank 575 (worldwide, last 10 years), Rank 43 (worldwide, 15 years or less), Rank 3 (Austria, last 10 years), Rank 8 (cohort of 2015) (IDEAS/RePEc, September 2026)
 - Rank 28 Author (5 years) & Rank 11 Young Authors (Wirtschaftswoche/Forschungsmonitoring)
 
 ## Commissions of trust
