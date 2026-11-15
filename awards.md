@@ -22,8 +22,8 @@ author_profile: true
 
 - *Wirtschaftswoche / Forschungsmonitoring* Ranking: Rank 28 (author ranking, 5 years); Rank 11 (young authors)
 - IDEAS RePEc
-    - Top Economists (worldwide, publications in last 10 years): Rank 575 (as of September 2026)
-    - Top Economists (worldwide, 15 years or less): Rank 43 (as of September 2026)
-    - Top Economists (Austria, publications in last 10 years): Rank 3 (as of September 2026)
-    - Economist ranking by cohorts (worldwide, cohort of 2015): Rank 8 (as of September 2026)
+    - Top Economists (worldwide, publications in last 10 years): Rank 572 (as of October 2026)
+    - Top Economists (worldwide, 15 years or less): Rank 44 (as of October 2026)
+    - Top Economists (Austria, publications in last 10 years): Rank 3 (as of October 2026)
+    - Economist ranking by cohorts (worldwide, cohort of 2015): Rank 8 (as of October 2026)
 
