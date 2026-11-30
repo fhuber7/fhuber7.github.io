@@ -1,9 +1,25 @@
 ---
-layout: single
-title: "Home"
+layout: about
+title: about
 permalink: /
-author_profile: true
-classes: wide
+subtitle: Professor of Economics, <a href='https://www.plus.ac.at/economics/'>University of Salzburg</a>
+
+profile:
+  align: right
+  image: prof_pic.jpg
+  image_circular: false
+  more_info: >
+    <p>Department of Economics</p>
+    <p>Mönchsberg 2a</p>
+    <p>5020 Salzburg, Austria</p>
+
+selected_papers: true # the ten papers marked selected={true} in papers.bib (the CV's top 10)
+social: true # contact and profile links at the bottom of the page
+
+announcements:
+  enabled: false
+latest_posts:
+  enabled: false
 ---
 
 I am a Professor of Economics at the *University of Salzburg*, focusing on Bayesian time series econometrics and its applications in macroeconomics and finance. Prior to joining the University of Salzburg, I held an assistant professor position at WU Wien and worked as an economist in the foreign research division (AUSA) of the Oesterreichische Nationalbank (OeNB).

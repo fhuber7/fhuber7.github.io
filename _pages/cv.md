@@ -1,9 +1,10 @@
 ---
-layout: single
-title: "CV"
+layout: page
+title: CV
 permalink: /cv/
-author_profile: true
-classes: wide
+description: 
+nav: true
+nav_order: 6
 ---
 
 ## Education

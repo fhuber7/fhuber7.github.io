@@ -1,9 +1,10 @@
 ---
-layout: single
-title: "Third-party funding"
+layout: page
+title: funding
 permalink: /research/
-author_profile: true
-classes: wide
+description: Third-party funded research projects.
+nav: true
+nav_order: 3
 ---
 
 ## Third-party funded projects

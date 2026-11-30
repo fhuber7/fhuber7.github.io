@@ -1,8 +1,10 @@
 ---
-layout: single
-title: "Awards & Rankings"
+layout: page
+title: awards
 permalink: /awards/
-author_profile: true
+description: Awards and rankings.
+nav: true
+nav_order: 4
 ---
 
 ## Awards
@@ -26,4 +28,3 @@ author_profile: true
     - Top Economists (worldwide, 15 years or less): Rank 44 (as of October 2026)
     - Top Economists (Austria, publications in last 10 years): Rank 3 (as of October 2026)
     - Economist ranking by cohorts (worldwide, cohort of 2015): Rank 8 (as of October 2026)
-

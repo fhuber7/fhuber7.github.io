@@ -1,9 +1,10 @@
 ---
-layout: single
-title: "Computer codes"
+layout: page
+title: code
 permalink: /code/
-author_profile: true
-classes: wide
+description: Software packages and replication code.
+nav: true
+nav_order: 5
 ---
 
 This page collects software packages and replication code for my research, written in R and Rcpp. The replication packages are self-contained and reproduce the main results of the corresponding paper on simulated data. Note that these models are fairly complex and some knowledge of Bayesian econometrics / statistics is needed to understand the effect of priors. I do not offer any support for these codes. Although I try to keep them error-free, I can’t guarantee this — if you find an error, please contact me.

@@ -1,9 +1,10 @@
 ---
-layout: single
-title: "Working Papers"
+layout: page
+title: working papers
 permalink: /working-papers/
-author_profile: true
-classes: wide
+description: Papers under revision and work in progress.
+nav: true
+nav_order: 2
 ---
 
 ## Working papers under revision
