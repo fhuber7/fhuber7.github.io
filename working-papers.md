@@ -10,7 +10,6 @@ classes: wide
 
 - *Asymmetries in International Financial Spillovers*, with K. Klieber, M. Marcellino, L. Onorante and M. Pfarrhofer (reject and resubmit, European Economic Review). [arXiv:2410.16214](https://arxiv.org/abs/2410.16214)
 - *Bayesian modelling of VAR precision matrices using stochastic block networks*, with G. Koop, M. Marcellino and T. Scheckel (revision requested, Journal of Applied Econometrics). [arXiv:2407.16349](https://arxiv.org/abs/2407.16349)
-- *Coarsened Bayesian VARs — Correcting BVARs for Incorrect Specification*, with M. Marcellino and T. Scheckel (revision requested, Journal of Business & Economic Statistics). [arXiv:2304.07856](https://arxiv.org/abs/2304.07856)
 - *Beware of Large Shocks! A Non-Parametric Structural Inflation Model*, with E. Bobeica, S. Holton and C.M. Hernández (revision requested, International Economic Review). [ECB Working Paper 3052](https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp3052~d9937e701b.en.pdf)
 - *General Seemingly Unrelated Local Projections*, with C. Matthes and M. Pfarrhofer (revision requested, International Economic Review). [arXiv:2410.17105](https://arxiv.org/abs/2410.17105)
 - *Risky Oil: It's All in the Tails*, with C. Baumeister and M. Marcellino (revision requested, Journal of Economic Dynamics and Control). [CEPR DP 19129](https://cepr.org/publications/dp19129)

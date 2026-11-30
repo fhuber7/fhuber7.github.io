@@ -13,6 +13,7 @@ See also my [working papers and work in progress](/working-papers/).
 ### 2026 & forthcoming
 - *The Distributional Effects of Economic Uncertainty*, with T. Tornese and M. Marcellino. **International Economic Review**, forthcoming. DOI: [10.1111/iere.70096](https://doi.org/10.1111/iere.70096)
 - *A Flexible Approach to Augmenting a Bayesian VAR with Nonlinear Factors*, with T. Clark and G. Koop. **Journal of Business & Economic Statistics**, forthcoming. DOI: [10.1080/07350015.2026.2703238](https://doi.org/10.1080/07350015.2026.2703238)
+- *Robust Bayesian VARs through Power Posteriors*, with M. Marcellino and T. Scheckel. **Journal of Business & Economic Statistics**, forthcoming.
 - *Bayesian Modeling of TVP-VARs Using Regression Trees*, with N. Hauzenberger, G. Koop and J. Mitchell. **Annals of Applied Statistics**, forthcoming.
 - *Bayesian Inference in High-Dimensional Time-varying Parameter Models using Integrated Rotated Gaussian Approximations*, with G. Koop and M. Pfarrhofer. **Advances in Econometrics**, forthcoming.
 - *Interpretable Bayesian machine learning for assessing the effects of climate news shocks on firm-level returns*, with L. Barbaglia, L. Frattarolo, N. Hauzenberger, D. Hirschbühl, L. Onorante, M. Pfarrhofer and L. Tiozzo Pezzoli. **Journal of Financial Econometrics**, 24/5 (2026): ID nbag018. DOI: [10.1093/jjfinec/nbag018](https://doi.org/10.1093/jjfinec/nbag018)
