@@ -50,6 +50,10 @@ html[data-theme="dark"] {
   // a lighter tint of the PLUS green, readable on the dark background
   --global-theme-color: #8fb0a9;
   --global-hover-color: #8fb0a9;
+  // same PLUS grey footer as in light mode (the theme would switch to a light-grey bar)
+  --global-footer-bg-color: #59605e;
+  --global-footer-text-color: #ffffff;
+  --global-footer-link-color: #ffffff;
 }
 
 // plus.ac.at sets its text in Helvetica / Arial

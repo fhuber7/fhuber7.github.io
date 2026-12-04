@@ -75,7 +75,8 @@ The project aims to improve empirical exchange rate models by accounting for unc
 **Selected project publications**
 {: .project-pubs-head}
 
+- [The regional transmission of uncertainty shocks on income inequality in the United States](/publications/#Fischer2021the), *Journal of Economic Behavior & Organization*, 2021
 - [A Bayesian panel vector autoregression to analyze the impact of climate shocks on high-income economies](/publications/#Huber2023a), *The Annals of Applied Statistics*, 2023
-- [Model instability in predictive exchange rate regressions](/publications/#Hauzenberger2020model), *Journal of Forecasting*, 2020
+- [The dynamic impact of monetary policy on regional housing prices in the US](/publications/#Fischer2021theb), *Real Estate Economics*, 2021
 {: .project-pubs}
 
