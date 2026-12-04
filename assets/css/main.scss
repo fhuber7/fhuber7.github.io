@@ -1,0 +1,76 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+@charset "utf-8";
+
+/* Built-in Sass modules you’ll likely use across partials */
+@use "sass:math";
+@use "sass:string";
+
+/* Configure your design tokens BEFORE loading any of your partials.
+   Make sure `_sass/_variables.scss` declares `$max-content-width: 72rem !default;` */
+@use "variables" with (
+  $max-content-width: {{ site.max_width | default:  "930px" }}
+);
+
+/* Your project partials — convert these files to `@use "variables";`
+   (or `@use "variables" as *;`) inside each file and qualify variables if needed. */
+@use "themes";
+@use "layout";
+
+// Core styles organized by usage
+@use "typography";
+@use "navbar";
+@use "footer";
+@use "blog";
+@use "publications";
+@use "components";
+@use "utilities";
+
+// Other specialized styles
+@use "tabs";
+@use "teachings";
+@use "typograms";
+
+// -----------------------------------------------------------------------------
+// University of Salzburg corporate design (site-specific additions)
+// Colours from plus.ac.at: --plus-ci-green #346f63, --plus-ci-gray #59605e.
+// The theme files above are loaded unchanged; this block only overrides.
+// -----------------------------------------------------------------------------
+
+:root {
+  --global-theme-color: #346f63; // links, active menu item, journal badges
+  --global-hover-color: #346f63;
+  --global-footer-bg-color: #59605e; // PLUS grey
+  --global-footer-text-color: #ffffff;
+  --global-footer-link-color: #ffffff;
+}
+
+html[data-theme="dark"] {
+  // a lighter tint of the PLUS green, readable on the dark background
+  --global-theme-color: #8fb0a9;
+  --global-hover-color: #8fb0a9;
+}
+
+// plus.ac.at sets its text in Helvetica / Arial
+body {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+// smaller portrait on the home page (theme default: 30% from 576px up, 100% below)
+.profile {
+  width: 45%;
+}
+
+@media (min-width: 576px) {
+  .profile {
+    width: 21%;
+  }
+}
+
+// address under the portrait: normal font instead of the theme's monospace, so it fits the narrower column
+.profile .more-info {
+  font-family: inherit;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
