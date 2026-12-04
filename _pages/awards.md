@@ -7,24 +7,42 @@ nav: true
 nav_order: 4
 ---
 
+{% comment %} Content lives in _data/awards.yml and _data/rankings.yml; styles in assets/css/main.scss. {% endcomment %}
+
 ## Awards
-- 2022-2023 Outstanding Paper Award of the *International Journal of Forecasting* for the paper "Real-time inflation forecasting using non-linear dimension reduction techniques"
-- Winner of the 2024 Kurt-Zopf-Förderpreis awarded by the University of Salzburg
-- 2023 Distinguished Author of the *Journal of Applied Econometrics*
-- Elected Fellow of the Society for Economic Measurement (SEM)
-- Best Paper Award of the *Scottish Journal of Political Economy*
-- Winner of the 2020 V. Jurgutis award granted by the Bank of Lithuania
-- Recipient of the 2019 Klaus-Liebscher-Research-Scholarship awarded by the OeNB
-- Ordinary member of the European Academy of Sciences & Arts
-- Winner of the 2018 Young Economist Award of the Austrian Economic Association (NOeG)
-- Winner of the 2015 Stephan Koren Prize for the dissertation *"Bayesian Inference in Global Vector Autoregressive Models"* (WU Vienna)
-- Winner of the 2014 Young Economist Award of the Austrian Economic Association (NOeG)
+
+<div class="publications awards">
+<ol class="bibliography">
+{%- for a in site.data.awards %}
+<li><div class="row">
+<div class="col col-sm-2 abbr">{% if a.logo %}<img class="award-logo" src="{{ a.logo | relative_url }}" alt="{{ a.by }}">{% else %}<abbr class="badge rounded w-100">{{ a.badge }}</abbr>{% endif %}</div>
+<div class="col-sm-10">
+<div class="title">{{ a.title }} <span class="award-year">{{ a.year }}</span></div>
+<div class="author">{{ a.by }}</div>
+{% if a.detail %}<div class="periodical">{% if a.link %}<a href="{{ a.link | relative_url }}">{{ a.detail }}</a>{% else %}{{ a.detail }}{% endif %}</div>{% endif %}
+</div>
+</div></li>
+{%- endfor %}
+</ol>
+</div>
 
 ## Rankings
 
-- *Wirtschaftswoche / Forschungsmonitoring* Ranking: Rank 28 (author ranking, 5 years); Rank 11 (young authors)
-- IDEAS RePEc
-    - Top Economists (worldwide, publications in last 10 years): Rank 572 (as of October 2026)
-    - Top Economists (worldwide, 15 years or less): Rank 44 (as of October 2026)
-    - Top Economists (Austria, publications in last 10 years): Rank 3 (as of October 2026)
-    - Economist ranking by cohorts (worldwide, cohort of 2015): Rank 8 (as of October 2026)
+<div class="publications rankings">
+<ol class="bibliography">
+{%- for r in site.data.rankings %}
+<li><div class="row">
+<div class="col col-sm-2 abbr"><abbr class="badge rounded w-100">{{ r.badge }}</abbr></div>
+<div class="col-sm-10">
+<div class="title"><a href="{{ r.url }}">{{ r.source }}</a></div>
+{% if r.as_of %}<div class="author">as of {{ r.as_of }}</div>{% endif %}
+<div class="rank-tiles">
+{%- for k in r.ranks %}
+{% if k.url %}<a class="rank-tile" href="{{ k.url }}">{% else %}<div class="rank-tile">{% endif %}<span class="rank-number">{{ k.rank }}</span><span class="rank-label">{{ k.label }}</span>{% if k.url %}</a>{% else %}</div>{% endif %}
+{%- endfor %}
+</div>
+</div>
+</div></li>
+{%- endfor %}
+</ol>
+</div>

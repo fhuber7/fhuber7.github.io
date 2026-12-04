@@ -1,0 +1,26 @@
+# Rankings, rendered by _pages/awards.md as tiles. Update the IDEAS ranks and as_of monthly (keep cv.md in sync).
+- badge: RePEc
+  source: IDEAS / RePEc
+  url: https://ideas.repec.org/f/phu448.html
+  as_of: October 2026
+  ranks:
+    - rank: 572
+      label: Top economists worldwide, publications in the last 10 years
+      url: https://ideas.repec.org/top/top.person.all10.html
+    - rank: 44
+      label: Top economists worldwide, 15 years or less
+      url: https://ideas.repec.org/top/top.young.html
+    - rank: 3
+      label: Top economists in Austria, publications in the last 10 years
+      url: https://ideas.repec.org/top/top.austria.html
+    - rank: 8
+      label: Economist ranking by cohort, cohort of 2015
+      url: https://ideas.repec.org/top/top.cohorts.html
+- badge: WiWo
+  source: Wirtschaftswoche / Forschungsmonitoring
+  url: https://forschungsmonitoring.org/
+  ranks:
+    - rank: 28
+      label: Author ranking, last 5 years
+    - rank: 11
+      label: Young authors

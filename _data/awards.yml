@@ -1,0 +1,50 @@
+# Awards and honours, rendered by _pages/awards.md (same badge layout as the publication list).
+# Fields: year, badge (short label in the green box), title, by (awarding body),
+# optional detail (e.g. the paper) with optional link, optional logo (image path; replaces the badge).
+- year: "2022–2023"
+  badge: IJF
+  title: Outstanding Paper Award
+  by: International Journal of Forecasting (International Institute of Forecasters)
+  detail: "for “Real-time inflation forecasting using non-linear dimension reduction techniques”"
+  link: /publications/#Hauzenberger2023realtime
+- year: "2024"
+  badge: PLUS
+  title: Kurt-Zopf-Förderpreis
+  by: University of Salzburg
+- year: "2023"
+  badge: JAE
+  title: Distinguished Author
+  by: Journal of Applied Econometrics
+- year: "2023"
+  badge: SEM
+  title: Elected Fellow
+  by: Society for Economic Measurement
+- year: "2022"
+  badge: SJPE
+  title: Best Paper Award
+  by: Scottish Journal of Political Economy
+- year: "2020"
+  badge: LB
+  title: Vladas Jurgutis Award
+  by: Bank of Lithuania
+- year: "2019"
+  badge: OeNB
+  title: Klaus Liebscher Economic Research Scholarship
+  by: Oesterreichische Nationalbank
+- year: "2019"
+  badge: EASA
+  title: Ordinary Member
+  by: European Academy of Sciences and Arts
+- year: "2018"
+  badge: NOeG
+  title: Young Economist Award
+  by: Austrian Economic Association (NOeG)
+- year: "2015"
+  badge: WU
+  title: Stephan Koren Prize
+  by: WU Vienna, best dissertation
+  detail: "for the dissertation “Bayesian Inference in Global Vector Autoregressive Models”"
+- year: "2014"
+  badge: NOeG
+  title: Young Economist Award
+  by: Austrian Economic Association (NOeG)
