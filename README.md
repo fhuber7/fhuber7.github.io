@@ -1,36 +1,42 @@
 # fhuber7.github.io
 
-Personal academic homepage of Florian Huber, live at https://fhuber7.github.io. Built with [Jekyll](https://jekyllrb.com/) and the [Minimal Mistakes](https://github.com/mmistakes/minimal-mistakes) theme (loaded via `remote_theme`, pinned to a release in `_config.yml`). GitHub Pages builds and deploys the site directly from the `main` branch. This README is excluded from the built site.
+Personal academic homepage of Florian Huber, live at https://fhuber7.github.io. Built with [Jekyll](https://jekyllrb.com/) and the [al-folio](https://github.com/alshedivat/al-folio) theme (v1.2, gem-based: `al_folio_core`). This README is excluded from the built site.
 
-## Structure
+## How it is published
+
+Pushing to `main` runs `.github/workflows/deploy.yml`, which builds the site in GitHub Actions and pushes the result to the `gh-pages` branch. GitHub Pages serves `gh-pages`. Do not edit `gh-pages` by hand.
+
+## Where things are
 
 ```
 .
-├── _config.yml                 # site settings, theme, author sidebar links
-├── _data/navigation.yml        # top navigation
-├── _includes/head/custom.html  # sidebar styling and link behaviour
-├── index.md                    # home page
-├── publications.md             # journal articles, other publications, book chapters
-├── working-papers.md           # papers under revision and work in progress
-├── research.md                 # third-party funding
-├── awards.md                   # awards and rankings
-├── code.md                     # R packages and replication code
-├── cv.md                       # CV (repeats awards, rankings, funding and top papers)
-├── assets/images/profile.jpg   # sidebar photo
-└── Gemfile                     # Ruby dependencies (local preview only)
+├── _config.yml                 # site settings (name, URL, theme options)
+├── _data/socials.yml           # contact and profile links on the home page
+├── _bibliography/papers.bib    # all publications (journal articles, chapters); drives /publications/
+├── _pages/
+│   ├── about.md                # home page (bio, portrait, selected publications)
+│   ├── publications.md         # renders papers.bib, grouped by year
+│   ├── working-papers.md       # papers under revision and work in progress
+│   ├── research.md             # third-party funding: abstracts, amounts, selected project publications
+│   ├── awards.md, code.md, cv.md
+├── assets/css/main.scss        # theme styles plus the University of Salzburg corporate colours
+├── assets/img/prof_pic.jpg     # portrait
+└── Gemfile, Gemfile.lock       # Ruby dependencies (from the al-folio template)
 ```
 
 ## Editing content
 
-All pages are plain Markdown. Commit to `main` and GitHub Pages rebuilds the site within a minute or two.
+- **New publication:** add a BibTeX entry to `_bibliography/papers.bib` (the record from `https://doi.org/<DOI>` with `Accept: application/x-bibtex` is a good start). Use the print year, add `abbr = {JBES}` for the journal badge, `note = {forthcoming}` while forthcoming, and `selected = {true}` to show it on the home page.
+- **Other pages:** edit the Markdown files in `_pages/`. The CV repeats awards, rankings, funding and top papers; keep it in sync.
 
-- `cv.md` repeats information from `awards.md`, `publications.md` and `research.md`. Update it whenever those change.
-- Check a deploy with `gh api repos/fhuber7/fhuber7.github.io/pages/builds/latest` or on the live page. Do not use `raw.githubusercontent.com`, which can serve stale copies.
-- To update the theme, change the release tag in `remote_theme` deliberately and check the live site afterwards.
+## Previewing locally
 
-## Previewing locally (optional)
+Needs Ruby 3.3+ (e.g. Homebrew's `ruby`) and a UTF-8 locale:
 
 ```bash
+bundle config set --local path vendor/bundle
 bundle install
-bundle exec jekyll serve   # then open http://localhost:4000
+PATH=/opt/homebrew/opt/ruby/bin:$PATH LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 bundle exec jekyll serve --host 127.0.0.1 --port 4000
 ```
+
+ImageMagick is switched off in `_config.yml` (`imagemagick.enabled: false`), so images are served as they are.
