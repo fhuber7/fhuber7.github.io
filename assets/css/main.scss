@@ -74,3 +74,24 @@ body {
   font-size: 0.85rem;
   line-height: 1.5;
 }
+
+// funding page: meta line under each project title, small list of selected project publications
+.project-meta {
+  color: var(--global-text-color-light);
+  font-size: 0.9rem;
+  margin-top: -0.4rem;
+}
+
+.project-pubs-head {
+  font-size: 0.85rem;
+  margin-bottom: 0.2rem;
+}
+
+ul.project-pubs {
+  font-size: 0.85rem;
+  margin-bottom: 2rem;
+
+  li {
+    margin-bottom: 0.15rem;
+  }
+}
