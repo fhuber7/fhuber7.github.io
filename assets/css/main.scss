@@ -261,3 +261,77 @@ html:not([data-theme="dark"]) .award-logo {
 a.rank-tile:hover {
   border-color: var(--global-theme-color);
 }
+
+// PhD students page (_pages/phd-students.md): cards in the style of the award cards
+.student-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(21rem, 1fr));
+  gap: 0.75rem;
+  margin: 0.75rem 0 2rem;
+}
+
+.student-grid-current {
+  grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr));
+  align-items: start; // cards with only a name stay small
+}
+
+.student-card {
+  padding: 0.75rem 0.9rem 0.85rem;
+  border: 1px solid var(--global-divider-color);
+  border-left: 4px solid var(--global-theme-color);
+  border-radius: 0.3rem;
+  line-height: 1.4;
+}
+
+.student-name {
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.student-meta {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--global-theme-color);
+  margin: 0.1rem 0 0.35rem;
+}
+
+.student-thesis {
+  font-style: italic;
+  font-size: 0.92rem;
+  margin-bottom: 0.35rem;
+}
+
+.student-note {
+  font-style: normal;
+  font-weight: normal;
+  font-size: 0.8rem;
+  color: var(--global-text-color-light);
+}
+
+.student-position {
+  font-size: 0.88rem;
+  color: var(--global-text-color-light);
+
+  i {
+    margin-right: 0.25rem;
+    font-size: 0.8rem;
+  }
+}
+
+.student-pubs-head {
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-top: 0.55rem;
+}
+
+ul.student-pubs {
+  font-size: 0.82rem;
+  line-height: 1.35;
+  padding-left: 1.1rem;
+  margin: 0.2rem 0 0;
+
+  li {
+    margin-bottom: 0.2rem;
+  }
+}
