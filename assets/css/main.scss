@@ -95,3 +95,13 @@ ul.project-pubs {
     margin-bottom: 0.15rem;
   }
 }
+
+// funding amount per project in the PLUS corporate red (--plus-ci-red on plus.ac.at)
+.project-sum {
+  color: #ad1810;
+  font-weight: 600;
+}
+
+html[data-theme="dark"] .project-sum {
+  color: #f07b72; // lighter red, readable on the dark background
+}

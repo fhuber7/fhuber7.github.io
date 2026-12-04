@@ -9,7 +9,7 @@ nav_order: 3
 
 ### Exploring the Macro-to-Micro Propagation of Aggregate Shocks: The Role of Nonlinearities and Heterogeneity
 
-PI · total funding ~€288,000 · 2026–2029 · Jubiläumsfonds der Oesterreichischen Nationalbank (OeNB), project 19090 · <em>ongoing</em>
+<span class="project-sum">~€288,000</span> · PI · 2026–2029 · Jubiläumsfonds der Oesterreichischen Nationalbank (OeNB), project 19090 · <em>ongoing</em>
 {: .project-meta}
 
 This project studies how aggregate shocks propagate to households, firms and regions, and whether this transmission is nonlinear and differs across units. We develop Bayesian machine learning methods that allow for nonlinear effects without strong assumptions on their form and that link the responses of individual units to their characteristics. Applications cover how households in euro area countries adjust their inflation expectations after oil supply shocks, how economic policy uncertainty affects U.S. states, and how advanced and emerging economies differ in their resilience to oil supply shocks.
@@ -22,7 +22,7 @@ This project studies how aggregate shocks propagate to households, firms and reg
 
 ### High-dimensional statistical learning: New methods to advance economic and sustainability policies
 
-PI (together with colleagues from WU, TU Wien, WIFO) · total funding €2,000,000 · 2019–2024 · Zukunftskolleg of the Austrian Science Fund (FWF), project ZK 35 · <em>concluded</em>
+<span class="project-sum">€2,000,000</span> · PI (together with colleagues from WU, TU Wien, WIFO) · 2019–2024 · Zukunftskolleg of the Austrian Science Fund (FWF), project ZK 35 · <em>concluded</em>
 {: .project-meta}
 
 Socioeconomic data have become ever larger and more complex, while the methods used to inform policy makers still focus on small to medium-sized datasets. This Zukunftskolleg brought together Bayesian econometrics, statistical model checking and machine learning to build tools for big data in economics and the social sciences, with particular attention to measuring uncertainty and producing density forecasts. The new methods were applied to policy questions such as the effects of economic uncertainty on income inequality and the links between greenhouse gas emissions and the macroeconomy.
@@ -37,7 +37,7 @@ Socioeconomic data have become ever larger and more complex, while the methods u
 
 ### Between fostering and limiting central bank independence: The impact of constitutional court decisions
 
-PI · total funding €118,000 · 2020–2023 · Jubiläumsfonds der Oesterreichischen Nationalbank (OeNB), project 18304 · <em>concluded</em>
+<span class="project-sum">€118,000</span> · PI · 2020–2023 · Jubiläumsfonds der Oesterreichischen Nationalbank (OeNB), project 18304 · <em>concluded</em>
 {: .project-meta}
 
 The project studies how legal challenges to the monetary policy of the European Central Bank affect financial markets and the economy. We measure market reactions around the rulings of the European Court of Justice and national constitutional courts in the Pringle, Gauweiler and Weiss cases and trace their macroeconomic effects. Rulings that confirm the ECB's mandate ease financial conditions, most strongly in the euro area periphery: sovereign spreads fall, the euro appreciates and uncertainty declines.
@@ -52,7 +52,7 @@ The project studies how legal challenges to the monetary policy of the European 
 
 ### The impact of fiscal policy on the term structure of interest rates within the Eurozone
 
-Co-PI (with Manfred M. Fischer, WU) · total funding €195,000 · 2019–2022 · Jubiläumsfonds der Oesterreichischen Nationalbank (OeNB), project 18127 · <em>concluded</em>
+<span class="project-sum">€195,000</span> · Co-PI (with Manfred M. Fischer, WU) · 2019–2022 · Jubiläumsfonds der Oesterreichischen Nationalbank (OeNB), project 18127 · <em>concluded</em>
 {: .project-meta}
 
 The project develops flexible Bayesian time-varying parameter VARs to model the interaction between the macroeconomy and the term structure of interest rates. The models let the data decide whether parameters evolve gradually, break abruptly or depend on observed drivers such as fiscal policy, economic uncertainty or the business cycle, and they remain usable for the short time series available for the euro area. Applied to government bond yields, the approach improves forecasts and shows how the level, slope and curvature of the yield curve change with the monetary regime, the business cycle and the fiscal stance.
@@ -67,7 +67,7 @@ The project develops flexible Bayesian time-varying parameter VARs to model the 
 
 ### Modeling and forecasting exchange rates in a unified econometric framework
 
-PI · total funding €150,000 · 2018–2019 · Jubiläumsfonds der Oesterreichischen Nationalbank (OeNB), project 17650 · <em>concluded</em>
+<span class="project-sum">€150,000</span> · PI · 2018–2019 · Jubiläumsfonds der Oesterreichischen Nationalbank (OeNB), project 17650 · <em>concluded</em>
 {: .project-meta}
 
 The project aims to improve empirical exchange rate models by accounting for uncertainty about their structure within flexible Bayesian nonlinear time series models. These models jointly describe exchange rates and latent fundamentals such as the output gap or trend inflation. Forecasting exercises assess whether time-varying fundamentals and dynamic prediction pools improve on standard models and the random walk benchmark.
