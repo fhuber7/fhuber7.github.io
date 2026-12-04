@@ -14,7 +14,7 @@ nav_order: 4
 <div class="award-grid">
 {%- for a in site.data.awards %}
 <div class="award-card">
-<div class="award-logo">{% if a.logo %}<img src="{{ a.logo | relative_url }}" alt="{{ a.by }}" loading="lazy" style="height: {{ a.logo_height | default: 2.4 }}rem">{% else %}<abbr class="badge rounded">{{ a.badge }}</abbr>{% endif %}</div>
+<div class="award-logo">{% if a.logo %}<img src="{{ a.logo | relative_url }}" alt="{{ a.by }}" loading="lazy" style="height: {{ a.logo_height | default: 2.4 | times: 0.8 }}rem">{% else %}<abbr class="badge rounded">{{ a.badge }}</abbr>{% endif %}</div>
 <div class="award-year">{{ a.year }}</div>
 <div class="award-title">{{ a.title }}</div>
 <div class="award-by">{{ a.by }}</div>
