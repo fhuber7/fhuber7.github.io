@@ -1,5 +1,7 @@
 # Rankings, rendered by _pages/awards.md as tiles. Update the IDEAS ranks and as_of monthly (keep cv.md in sync).
 - badge: RePEc
+  logo: /assets/img/logos/ideas.png
+  logo_height: 2.28
   source: IDEAS / RePEc
   url: https://ideas.repec.org/f/phu448.html
   as_of: October 2026
@@ -17,6 +19,8 @@
       label: Economist ranking by cohort, cohort of 2015
       url: https://ideas.repec.org/top/top.cohorts.html
 - badge: WiWo
+  logo: /assets/img/logos/wiwo.png
+  logo_height: 2.18
   source: Wirtschaftswoche / Forschungsmonitoring
   url: https://forschungsmonitoring.org/
   ranks:
