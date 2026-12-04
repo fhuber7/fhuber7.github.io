@@ -1,3 +1,492 @@
+# Google Scholar citation counts, written by bin/update_scholar_citations.py.
 metadata:
-  last_updated:
-papers: {}
+  last_updated: '2026-12-04'
+papers:
+  '-h_4GLkAAAAJ:-7ulzOJl1JYC':
+    title: 'Statistical software for macroeconomic forecasting using BVARs: Open source code package in R on GitHub'
+    year: '2023'
+    citations: 0
+  '-h_4GLkAAAAJ:-95Q15plzcUC':
+    title: 'Dynamic Shrinkage Priors for Large Time-Varying Parameter Regressions Using Scalable Markov Chain Monte Carlo Methods'
+    year: ''
+    citations: 1
+  '-h_4GLkAAAAJ:-_dYPAW6P2MC':
+    title: 'International housing markets, unconventional monetary policy, and the zero lower bound'
+    year: ''
+    citations: 58
+  '-h_4GLkAAAAJ:-mN3Mh-tlDkC':
+    title: 'BGVAR: An R Package for Bayesian Global Vector Autoregressions with Shrinkage Priors'
+    year: '2020'
+    citations: 0
+  '-h_4GLkAAAAJ:-nhnvRiOwuoC':
+    title: 'Beyond Aggregate VARs: A Bayesian Benchmark for HANK Models'
+    year: '2026'
+    citations: 1
+  '-h_4GLkAAAAJ:08ZZubdj9fEC':
+    title: 'FORECASTING GLOBAL EQUITY INDICES USING LARGE BAYESIAN VARS'
+    year: '2016'
+    citations: 10
+  '-h_4GLkAAAAJ:0izLItjtcgwC':
+    title: 'Dynamic shrinkage in time‐varying parameter stochastic volatility in mean models'
+    year: '2021'
+    citations: 22
+  '-h_4GLkAAAAJ:1DsIQWDZLl8C':
+    title: 'Oil, inflation expectations, and household characteristics: A nonlinear heterogeneous agent VAR approach'
+    year: '2025'
+    citations: 5
+  '-h_4GLkAAAAJ:1Ye0OR6EYb4C':
+    title: 'Hawks vs. Doves: ECB’s Monetary Policy in Light of the Fed’s Policy Stance (Niko Hauzenberger, Florian Huber, Thomas Zörner)'
+    year: '2023'
+    citations: 0
+  '-h_4GLkAAAAJ:1lhNe0rCu4AC':
+    title: 'Hawks vs. Doves: ECB''s monetary policy in light of the Fed''s policy stance'
+    year: '2023'
+    citations: 2
+  '-h_4GLkAAAAJ:1taIhTC69MYC':
+    title: 'Interpretable Bayesian machine learning for assessing the effects of climate news shocks on firm-level returns'
+    year: '2026'
+    citations: 2
+  '-h_4GLkAAAAJ:2VqYfGB8ITEC':
+    title: 'Approximate Bayesian inference and forecasting in huge‐dimensional multicountry VARs'
+    year: '2022'
+    citations: 31
+  '-h_4GLkAAAAJ:2tRrZ1ZAMYUC':
+    title: 'Interest rates in Switzerland 1852-2020'
+    year: '2021'
+    citations: 7
+  '-h_4GLkAAAAJ:3NQIlFlcGxIC':
+    title: 'Data and code package for" Predictive Density Combination Using Bayesian Machine Learning"'
+    year: '2025'
+    citations: 0
+  '-h_4GLkAAAAJ:3bvyWxjaHKcC':
+    title: 'Clustered Local Projections for Short and Ultra-Short Time Series--A Hierarchical Bayesian Framework'
+    year: '2026'
+    citations: 3
+  '-h_4GLkAAAAJ:43bX7VzcjpAC':
+    title: 'Nowcasting economic activity in European regions using a mixed-frequency dynamic factor model'
+    year: '2025'
+    citations: 11
+  '-h_4GLkAAAAJ:4X0JR2_MtJMC':
+    title: 'Fast and order‐invariant inference in Bayesian VARs with nonparametric shocks'
+    year: '2024'
+    citations: 14
+  '-h_4GLkAAAAJ:4fKUyHm3Qg0C':
+    title: 'Structural breaks in Taylor rule based exchange rate models—evidence from threshold time varying parameter models'
+    year: '2017'
+    citations: 8
+  '-h_4GLkAAAAJ:4xDN1ZYqzskC':
+    title: 'Bayesian forecasting in economics and finance: A modern review'
+    year: '2024'
+    citations: 87
+  '-h_4GLkAAAAJ:6yz0xqPARnAC':
+    title: 'Coarsened Bayesian VARs--Correcting BVARs for Incorrect Specification'
+    year: '2023'
+    citations: 2
+  '-h_4GLkAAAAJ:738O_yMBCRsC':
+    title: 'Understanding the drivers of capital flows into the CESEE countries'
+    year: '2016'
+    citations: 15
+  '-h_4GLkAAAAJ:7BrZ7Jt4UNcC':
+    title: 'Bgvar: Bayesian Global Vector Autoregressions with Shrinkage Priors in R'
+    year: '2020'
+    citations: 0
+  '-h_4GLkAAAAJ:7Hz3ACDFbsoC':
+    title: 'Machine learning the macroeconomic effects of financial shocks'
+    year: '2025'
+    citations: 9
+  '-h_4GLkAAAAJ:8d8msizDQcsC':
+    title: 'Real-time inflation forecasting using non-linear dimension reduction techniques'
+    year: '2023'
+    citations: 79
+  '-h_4GLkAAAAJ:9Nmd_mFXekcC':
+    title: 'International effects of a compression of euro area yield curves'
+    year: '2020'
+    citations: 59
+  '-h_4GLkAAAAJ:9ZlFYXVOiuMC':
+    title: 'Bridging the information gap: small-scale nowcasting models of GDP growth for selected CESEE countries'
+    year: '2015'
+    citations: 14
+  '-h_4GLkAAAAJ:9c2xU6iGI7YC':
+    title: 'Fast and flexible Bayesian inference in time-varying parameter regression models'
+    year: '2022'
+    citations: 49
+  '-h_4GLkAAAAJ:AHdEip9mkN0C':
+    title: 'A tale of two tails: 130 years of growth at risk'
+    year: '2025'
+    citations: 8
+  '-h_4GLkAAAAJ:ALROH1vI_8AC':
+    title: 'Macroeconomic forecasting using BVARs'
+    year: '2024'
+    citations: 5
+  '-h_4GLkAAAAJ:AXPGKjj_ei8C':
+    title: 'Changes in US monetary policy and its transmission over the last century'
+    year: '2019'
+    citations: 6
+  '-h_4GLkAAAAJ:Ade32sEp0pkC':
+    title: 'Interest rates in Switzerland, 1852-2020'
+    year: '2021'
+    citations: 0
+  '-h_4GLkAAAAJ:Ak0FvsSvgGUC':
+    title: 'Threshold cointegration in international exchange rates: A Bayesian approach'
+    year: '2019'
+    citations: 28
+  '-h_4GLkAAAAJ:AvfA0Oy_GE0C':
+    title: 'Adaptive shrinkage in Bayesian vector autoregressive models'
+    year: '2019'
+    citations: 193
+  '-h_4GLkAAAAJ:BJbdYPG6LGMC':
+    title: 'BGVAR: Bayesian global vector autoregressions with shrinkage priors in R'
+    year: '2022'
+    citations: 46
+  '-h_4GLkAAAAJ:BUYA1_V_uYcC':
+    title: 'Factor augmented vector autoregressions, panel VARs, and global VARs'
+    year: '2019'
+    citations: 60
+  '-h_4GLkAAAAJ:Bg7qf7VwUHIC':
+    title: 'Forecasting euro area inflation using a huge panel of survey expectations'
+    year: '2024'
+    citations: 15
+  '-h_4GLkAAAAJ:BrmTIyaxlBUC':
+    title: 'How would a fiscal shock in Germany affect other European countries? Evidence from a Bayesian GVAR model with sign restrictions'
+    year: '2017'
+    citations: 19
+  '-h_4GLkAAAAJ:BzfGm06jWhQC':
+    title: 'Risky Oil: It''s All in the Tails'
+    year: '2024'
+    citations: 17
+  '-h_4GLkAAAAJ:CaZNVDsoPx4C':
+    title: 'Forecasting inflation using Bayesian nonparametric methods'
+    year: '2023'
+    citations: 49
+  '-h_4GLkAAAAJ:DUooU5lO8OsC':
+    title: 'The impact of labor cost growth on inflation in selected CESEE countries'
+    year: '2019'
+    citations: 5
+  '-h_4GLkAAAAJ:EYYDruWGBe4C':
+    title: 'Bayesian inference in high-dimensional time-varying parameter models using integrated rotated Gaussian approximations'
+    year: '2020'
+    citations: 14
+  '-h_4GLkAAAAJ:F1b5ZUV5XREC':
+    title: 'Nonlinearities in macroeconomic tail risk through the lens of big data quantile regressions'
+    year: '2024'
+    citations: 15
+  '-h_4GLkAAAAJ:F2UWTTQJPOcC':
+    title: 'Soft-Noncrossing Bayesian Panel Quantile Regression for Measuring Climate Tail Risk'
+    year: '2026'
+    citations: 0
+  '-h_4GLkAAAAJ:FiytvqdAVhgC':
+    title: 'Beware of large shocks! A non-parametric structural inflation model'
+    year: '2025'
+    citations: 14
+  '-h_4GLkAAAAJ:HE397vMXCloC':
+    title: 'Predicting crypto-currencies using sparse non-Gaussian state space models'
+    year: '2018'
+    citations: 66
+  '-h_4GLkAAAAJ:HIFyuExEbWQC':
+    title: 'A shot for the US economy'
+    year: '2022'
+    citations: 8
+  '-h_4GLkAAAAJ:HhcuHIWmDEUC':
+    title: 'Unconventional US Monetary Policy: New Tools Same Channels?'
+    year: '2016'
+    citations: 7
+  '-h_4GLkAAAAJ:HtS1dXgVpQUC':
+    title: 'Gaussian process vector autoregressions and macroeconomic uncertainty'
+    year: '2025'
+    citations: 38
+  '-h_4GLkAAAAJ:ILKRHgRFtOwC':
+    title: 'Predicting international equity returns: Evidence from time-varying parameter vector autoregressive models'
+    year: '2020'
+    citations: 20
+  '-h_4GLkAAAAJ:IaI1MmNe2tcC':
+    title: 'Asymmetries in International Financial Spillovers'
+    year: '2024'
+    citations: 1
+  '-h_4GLkAAAAJ:J_g5lzvAfSwC':
+    title: 'Trend fundamentals and exchange rate dynamics'
+    year: '2020'
+    citations: 6
+  '-h_4GLkAAAAJ:KNjnJ3z-R6IC':
+    title: 'DP18549 Investigating Growth-at-Risk Using a Multicountry Non-parametric Quantile Factor Model'
+    year: '2023'
+    citations: 0
+  '-h_4GLkAAAAJ:KUbvn5osdkgC':
+    title: 'Exchange rate dynamics and monetary policy: Evidence from a non-linear DSGE-VAR approach'
+    year: '2019'
+    citations: 2
+  '-h_4GLkAAAAJ:L7CI7m0gUJcC':
+    title: 'Stochastic model specification in Markov switching vector error correction models'
+    year: '2021'
+    citations: 14
+  '-h_4GLkAAAAJ:LdasjJ6CEcoC':
+    title: 'The distributional effects of economic uncertainty'
+    year: '2026'
+    citations: 11
+  '-h_4GLkAAAAJ:M3ejUd6NZC8C':
+    title: 'The international transmission of US shocks—Evidence from Bayesian global vector autoregressions'
+    year: '2016'
+    citations: 242
+  '-h_4GLkAAAAJ:MLfJN-KU85MC':
+    title: 'Inference in Bayesian additive vector autoregressive tree models'
+    year: '2022'
+    citations: 71
+  '-h_4GLkAAAAJ:Mojj43d5GZwC':
+    title: 'The dynamic impact of monetary policy on regional housing prices in the United States'
+    year: '2021'
+    citations: 78
+  '-h_4GLkAAAAJ:MpfHP-DdYjUC':
+    title: 'Forecasting natural gas prices in real time'
+    year: '2026'
+    citations: 17
+  '-h_4GLkAAAAJ:NaGl4SEjCO4C':
+    title: 'Forecasting exchange rates using multivariate threshold models'
+    year: '2016'
+    citations: 26
+  '-h_4GLkAAAAJ:O0nohqN1r9EC':
+    title: 'Double Descent and Benign Overfitting in Macroeconomic Forecasting'
+    year: '2026'
+    citations: 1
+  '-h_4GLkAAAAJ:OBSaB-F7qqsC':
+    title: 'ECB''s Monetary Policy in Light of the Fed''s Policy Stance'
+    year: '2024'
+    citations: 0
+  '-h_4GLkAAAAJ:OTTXONDVkokC':
+    title: 'Subspace shrinkage in conjugate Bayesian vector autoregressions'
+    year: '2023'
+    citations: 10
+  '-h_4GLkAAAAJ:OU6Ihb5iCvQC':
+    title: 'Unconventional US monetary policy: new tools, same channels?'
+    year: '2018'
+    citations: 29
+  '-h_4GLkAAAAJ:OcBU2YAGkTUC':
+    title: 'Schweizer Zinssätze: Ein Überblick von 1852 bis 2020'
+    year: ''
+    citations: 0
+  '-h_4GLkAAAAJ:PaBasH6fAo0C':
+    title: 'Predictive density combination using bayesian machine learning'
+    year: '2025'
+    citations: 13
+  '-h_4GLkAAAAJ:PyEswDtIyv0C':
+    title: 'Research Report (EPFL)'
+    year: ''
+    citations: 0
+  '-h_4GLkAAAAJ:QD3KBmkZPeQC':
+    title: 'Bayesian modeling of time-varying parameter vector autoregressions using regression trees'
+    year: '2026'
+    citations: 22
+  '-h_4GLkAAAAJ:QYdC8u9Cj1oC':
+    title: 'Investigating growth-at-risk using a multicountry nonparametric quantile factor model'
+    year: '2024'
+    citations: 49
+  '-h_4GLkAAAAJ:RoXSNcbkSzsC':
+    title: 'Academic Training'
+    year: ''
+    citations: 0
+  '-h_4GLkAAAAJ:SdhP9T11ey4C':
+    title: 'Introducing shrinkage in heavy-tailed state space models to predict equity excess returns: F. Huber et al.'
+    year: '2025'
+    citations: 3
+  '-h_4GLkAAAAJ:SeFeTyx0c_EC':
+    title: 'Forecasting with global vector autoregressive models: A Bayesian approach'
+    year: '2016'
+    citations: 150
+  '-h_4GLkAAAAJ:TIZ-Mc8IlK0C':
+    title: 'The Transmission of Euro Area Interest Rate Shocks to Asia--Do Effects Differ When Nominal Interest Rates are Negative?'
+    year: '2021'
+    citations: 5
+  '-h_4GLkAAAAJ:U4n9YNQMCAIC':
+    title: 'Bayesian modelling of VAR precision matrices using stochastic block networks'
+    year: '2024'
+    citations: 0
+  '-h_4GLkAAAAJ:U_HPUtbDl20C':
+    title: 'Building a Successful Fiscal Federation: Constitutional Lessons for the EU'
+    year: '2026'
+    citations: 1
+  '-h_4GLkAAAAJ:VN7nJs4JPk0C':
+    title: 'A Flexible Approach to Augmenting a Bayesian VAR with Nonlinear Factors'
+    year: '2026'
+    citations: 5
+  '-h_4GLkAAAAJ:VaXvl8Fpj5cC':
+    title: 'Nowcasting in a pandemic using non-parametric mixed frequency VARs'
+    year: '2023'
+    citations: 156
+  '-h_4GLkAAAAJ:WJVC3Jt7v1AC':
+    title: 'Tail forecasting with multivariate Bayesian additive regression trees'
+    year: '2023'
+    citations: 113
+  '-h_4GLkAAAAJ:WZBGuue-350C':
+    title: 'Country-level relationships of the human intake of N and P, animal and vegetable food, and alcoholic beverages with cancer and life expectancy'
+    year: '2020'
+    citations: 15
+  '-h_4GLkAAAAJ:XD-gHx7UXLsC':
+    title: 'The regional transmission of uncertainty shocks on income inequality in the United States'
+    year: '2021'
+    citations: 36
+  '-h_4GLkAAAAJ:XUvXOeBm_78C':
+    title: 'Évolution des taux d’intérêt suisses: une perspective de 1852 à 2020'
+    year: ''
+    citations: 0
+  '-h_4GLkAAAAJ:XiSMed-E-HIC':
+    title: 'Density forecasting using Bayesian global vector autoregressions with stochastic volatility'
+    year: '2016'
+    citations: 64
+  '-h_4GLkAAAAJ:XiVPGOgt02cC':
+    title: 'A Markov switching factor-augmented VAR model for analyzing US business cycles and monetary policy'
+    year: ''
+    citations: 40
+  '-h_4GLkAAAAJ:YsrPvlHIBpEC':
+    title: 'Fueling Inflation Risks: An Oil Shortage Scenario'
+    year: '2026'
+    citations: 1
+  '-h_4GLkAAAAJ:ZHo1McVdvXMC':
+    title: 'Modeling the evolution of monetary policy rules in CESEE'
+    year: '2016'
+    citations: 12
+  '-h_4GLkAAAAJ:_B80troHkn4C':
+    title: 'Should I stay or should I go? A latent threshold approach to large‐scale mixture innovation models'
+    year: '2019'
+    citations: 61
+  '-h_4GLkAAAAJ:aqlVkmm33-oC':
+    title: 'Global prediction of recessions'
+    year: '2015'
+    citations: 12
+  '-h_4GLkAAAAJ:b1wdh0AR-JQC':
+    title: 'Dynamic shrinkage priors for large time-varying parameter regressions using scalable markov chain monte carlo methods'
+    year: '2024'
+    citations: 19
+  '-h_4GLkAAAAJ:cWzG1nlazyYC':
+    title: 'The impact of macroprudential policies on capital flows in CESEE'
+    year: '2021'
+    citations: 38
+  '-h_4GLkAAAAJ:eMMeJKvmdy0C':
+    title: 'Debt regimes and the effectiveness of monetary policy'
+    year: '2018'
+    citations: 30
+  '-h_4GLkAAAAJ:fFSKOagxvKUC':
+    title: 'Exchange rate dynamics and monetary policy'
+    year: '2020'
+    citations: 0
+  '-h_4GLkAAAAJ:fQNAKQ3IYiAC':
+    title: 'The role of US-based FDI flows for global output dynamics'
+    year: '2019'
+    citations: 9
+  '-h_4GLkAAAAJ:g3aElNc5_aQC':
+    title: 'How to upcycle global trade The impact of output movements on the current trade weakness'
+    year: ''
+    citations: 0
+  '-h_4GLkAAAAJ:gKiMpY-AVTkC':
+    title: 'General Bayesian time‐varying parameter vector autoregressions for modeling government bond yields'
+    year: '2023'
+    citations: 26
+  '-h_4GLkAAAAJ:j8SEvjWlNXcC':
+    title: 'Model instability in predictive exchange rate regressions'
+    year: '2020'
+    citations: 15
+  '-h_4GLkAAAAJ:jgBuDB5drN8C':
+    title: 'Sophisticated and small versus simple and sizeable: When does it pay off to introduce drifting coefficients in Bayesian vector autoregressions?'
+    year: '2024'
+    citations: 26
+  '-h_4GLkAAAAJ:kVjdVfd2voEC':
+    title: 'General seemingly unrelated local projections'
+    year: '2024'
+    citations: 15
+  '-h_4GLkAAAAJ:kWvqk_afx_IC':
+    title: 'DP20050 The Distributional Effects of Economic Uncertainty'
+    year: '2025'
+    citations: 0
+  '-h_4GLkAAAAJ:kh2fBNsKQNwC':
+    title: 'Measuring the effectiveness of US monetary policy during the COVID‐19 recession'
+    year: '2021'
+    citations: 83
+  '-h_4GLkAAAAJ:kuK5TVdYjLIC':
+    title: 'A multi‐country dynamic factor model with stochastic volatility for euro area business cycle analysis'
+    year: '2020'
+    citations: 11
+  '-h_4GLkAAAAJ:kw52XkFRtyQC':
+    title: 'Forecasting and Modeling Macroeconomic Vulnerabilities in CESEE'
+    year: '2026'
+    citations: 0
+  '-h_4GLkAAAAJ:lgwcVrK6X84C':
+    title: 'Bayesian Nonlinear Regression using Sums of Simple Functions'
+    year: '2023'
+    citations: 3
+  '-h_4GLkAAAAJ:mKu_rENv82IC':
+    title: 'Coping with Covid: How Did Covid-19 Management Measures Affect Fiscal Federal Relations?'
+    year: '2021'
+    citations: 0
+  '-h_4GLkAAAAJ:mvPsJ3kp5DgC':
+    title: 'Sparse Bayesian vector autoregressions in huge dimensions'
+    year: '2020'
+    citations: 134
+  '-h_4GLkAAAAJ:ns9cj8rnVeAC':
+    title: 'Towards a new normal: how different paths of US monetary policy affect the world economy'
+    year: '2015'
+    citations: 14
+  '-h_4GLkAAAAJ:otzGkya1bYkC':
+    title: 'Are Phillips curves in CESEE still alive and well behaved?'
+    year: '2023'
+    citations: 0
+  '-h_4GLkAAAAJ:p__nRnzSRKYC':
+    title: 'Fragility and the effect of international uncertainty shocks'
+    year: '2020'
+    citations: 61
+  '-h_4GLkAAAAJ:q3oQSFYPqjQC':
+    title: 'Human capital accumulation and long‐term income growth projections for European regions'
+    year: '2018'
+    citations: 45
+  '-h_4GLkAAAAJ:qxL8FJ1GzNcC':
+    title: 'Price and Wage Rigidities in the Republic of Macedonia: Survey Evidence from Micro-Level Data'
+    year: '2015'
+    citations: 4
+  '-h_4GLkAAAAJ:sJsF-0ZLhtgC':
+    title: 'A Bayesian panel vector autoregression to analyze the impact of climate shocks on high-income economies'
+    year: '2023'
+    citations: 30
+  '-h_4GLkAAAAJ:sszUF3NjhM4C':
+    title: 'DP19964 Machine Learning the Macroeconomic Effects of Financial Shocks'
+    year: '2025'
+    citations: 0
+  '-h_4GLkAAAAJ:tOudhMTPpwUC':
+    title: 'Does joint modelling of the world economy pay off? Evaluating global forecasts from a Bayesian GVAR'
+    year: '2016'
+    citations: 39
+  '-h_4GLkAAAAJ:tS2w5q8j5-wC':
+    title: 'The shortage of safe assets in the US investment portfolio: Some international evidence'
+    year: '2017'
+    citations: 10
+  '-h_4GLkAAAAJ:tuHXwOkdijsC':
+    title: 'How important are global factors for understanding the dynamics of international capital flows?'
+    year: '2020'
+    citations: 59
+  '-h_4GLkAAAAJ:uVUOdF_882EC':
+    title: 'In this section'
+    year: ''
+    citations: 0
+  '-h_4GLkAAAAJ:uWiczbcajpAC':
+    title: 'Inducing Sparsity and Shrinkage in Time-Varying Parameter Models'
+    year: '2020'
+    citations: 154
+  '-h_4GLkAAAAJ:ubry08Y2EpUC':
+    title: 'Financial markets and legal challenges to unconventional monetary policy'
+    year: '2024'
+    citations: 4
+  '-h_4GLkAAAAJ:v1_lew4L6wgC':
+    title: 'Bayesian neural networks for macroeconomic analysis'
+    year: '2025'
+    citations: 32
+  '-h_4GLkAAAAJ:vbGhcppDl1QC':
+    title: 'Combining shrinkage and sparsity in conjugate vector autoregressive models'
+    year: '2021'
+    citations: 13
+  '-h_4GLkAAAAJ:w0F2JDEymm0C':
+    title: 'Does joint modelling of the world economy pay off? Evaluating global forecasts from a Bayesian GVAR'
+    year: '2015'
+    citations: 6
+  '-h_4GLkAAAAJ:w1MjKQ0l0TYC':
+    title: 'Reform Options–Political Choices Based on Principled Reflection'
+    year: ''
+    citations: 0
+  '-h_4GLkAAAAJ:yB1At4FlUx8C':
+    title: 'Spillovers from US monetary policy: evidence from a time varying parameter global vector auto-regressive model'
+    year: '2019'
+    citations: 92

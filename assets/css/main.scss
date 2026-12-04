@@ -356,3 +356,23 @@ ul.student-pubs {
     margin-bottom: 0.2rem;
   }
 }
+
+// Google Scholar count after the Bib button (_layouts/bib.liquid): a plain statement, not a framed button
+.publications ol.bibliography li .links a.btn.scholar-cites {
+  border-color: transparent;
+  color: var(--global-text-color-light);
+  text-transform: none;
+  padding-left: 0.4rem;
+  padding-right: 0.4rem;
+
+  i {
+    font-size: 1.35em;
+    vertical-align: -0.15em;
+    margin-right: 0.2rem;
+  }
+
+  &:hover {
+    color: var(--global-theme-color);
+    border-color: transparent;
+  }
+}
