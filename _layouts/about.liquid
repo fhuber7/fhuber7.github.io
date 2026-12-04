@@ -2,15 +2,16 @@
 layout: default
 ---
 {% comment %}
-  Copy of al_folio_core 1.0.15 _layouts/about.liquid. Only change: the social icons sit in the
-  profile block under the portrait instead of at the bottom of the page (no contact note).
+  Copy of al_folio_core 1.0.15 _layouts/about.liquid. Changes: the social icons sit in the
+  profile block under the portrait instead of at the bottom of the page (no contact note), and the
+  last name is bold, the first name not (the theme does it the other way round; same in _includes/header.liquid).
 {% endcomment %}
 <div class="post">
   <header class="post-header">
     <h1 class="post-title">
       {% if site.title == 'blank' %}
-        <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
-        {{ site.last_name }}
+        {{ site.first_name }} {{ site.middle_name }}
+        <span class="font-weight-bold">{{ site.last_name }}</span>
       {% else %}
         {{ site.title }}
       {% endif %}
