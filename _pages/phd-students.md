@@ -2,7 +2,7 @@
 layout: page
 title: phd students
 permalink: /phd-students/
-description: Current doctoral students and former PhD students I supervised, with their dissertations, current positions and selected publications.
+description: Current doctoral students with their research interests, and former PhD students I supervised with their dissertations, current positions and selected publications.
 nav: true
 nav_order: 5
 ---
@@ -18,9 +18,8 @@ nav_order: 5
 <div class="student-card">
 <div class="student-name">{% if s.website %}<a href="{{ s.website }}">{{ s.name }}</a>{% else %}{{ s.name }}{% endif %}</div>
 <div class="student-meta">{% if s.external %}External PhD student{% else %}PhD student{% endif %}{% if s.since %} since {{ s.since }}{% endif %}</div>
-{% if s.thesis %}<div class="student-thesis">{{ s.thesis }}{% if s.thesis_label %} <span class="student-note">({{ s.thesis_label }})</span>{% endif %}</div>{% endif %}
-{% if s.topic %}<div class="student-thesis">{{ s.topic }}</div>{% endif %}
 {% if s.position %}<div class="student-position"><i class="fa-solid fa-briefcase"></i> {{ s.position }}</div>{% endif %}
+{% if s.interests %}<div class="student-interests" aria-label="Research interests">{% for i in s.interests %}<span class="interest-tag">{{ i }}</span>{% endfor %}</div>{% endif %}
 {% if s.pubs %}<ul class="student-pubs">{% for p in s.pubs %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a>, <em>{{ p.venue }}</em>, {{ p.year }}</li>{% endfor %}</ul>{% endif %}
 </div>
 {%- endfor %}
