@@ -105,3 +105,25 @@ ul.project-pubs {
 html[data-theme="dark"] .project-sum {
   color: #f07b72; // lighter red, readable on the dark background
 }
+
+// Contact icons under the portrait (see _layouts/about.liquid), smaller than the theme's 4rem bottom row
+.profile .profile-social {
+  text-align: left;
+  margin-top: 0.6rem;
+
+  .contact-icons {
+    font-size: 1.15rem;
+    line-height: 1.6;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.15rem 0.6rem;
+
+    a i::before {
+      color: var(--global-text-color-light);
+    }
+
+    a:hover i::before {
+      color: var(--global-theme-color);
+    }
+  }
+}

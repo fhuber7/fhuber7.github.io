@@ -14,7 +14,7 @@ profile:
     <p>5020 Salzburg, Austria</p>
 
 selected_papers: true # the ten papers marked selected={true} in papers.bib (the CV's top 10)
-social: true # contact and profile links at the bottom of the page
+social: true # contact and profile icons under the portrait (see _layouts/about.liquid)
 
 announcements:
   enabled: false

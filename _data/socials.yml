@@ -5,10 +5,10 @@ orcid_id: 0000-0002-2896-7921
 github_username: fhuber7
 research_gate_profile: Florian-Huber
 repec:
-  logo: https://ideas.repec.org/favicon.ico
+  logo: ai ai-ideas-repec
   title: IDEAS / RePEc
   url: https://ideas.repec.org/f/phu448.html
 plus:
-  logo: https://www.plus.ac.at/favicon.ico
+  logo: fa-solid fa-building-columns
   title: University of Salzburg
   url: https://www.plus.ac.at/economics/people/faculty/florian-huber/?lang=en
