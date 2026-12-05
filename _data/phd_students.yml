@@ -21,21 +21,6 @@
       url: "https://arxiv.org/abs/2407.16349"
 
 - status: "current"
-  name: "Leopold Ringwald"
-  position: "International Institute for Applied Systems Analysis (IIASA)"
-  interests: ["Climate economics", "Weather shocks", "Bayesian econometrics"]
-
-- status: "current"
-  name: "Martin Meier"
-  position: "Financial Market Authority (FMA) Liechtenstein"
-  interests: ["Empirical macroeconomics", "Financial markets"]
-  pubs:
-    - title: "A Shot for the US Economy"
-      venue: "Finance Research Letters"
-      year: "2022"
-      url: "/publications/#Gachter2022a"
-
-- status: "current"
   name: "Natalie Burr"
   since: "2026"
   position: "Bank of England"
@@ -55,6 +40,21 @@
   name: "Samarth Narsipur"
   since: "2026"
   interests: ["Martingale posteriors", "Predictive Bayesian inference", "Bayesian VARs"]
+
+- status: "current"
+  name: "Leopold Ringwald"
+  position: "International Institute for Applied Systems Analysis (IIASA)"
+  interests: ["Climate economics", "Weather shocks", "Bayesian econometrics"]
+
+- status: "current"
+  name: "Martin Meier"
+  position: "Financial Market Authority (FMA) Liechtenstein"
+  interests: ["Empirical macroeconomics", "Financial markets"]
+  pubs:
+    - title: "A Shot for the US Economy"
+      venue: "Finance Research Letters"
+      year: "2022"
+      url: "/publications/#Gachter2022a"
 
 - status: "former"
   name: "Nico Petz"
