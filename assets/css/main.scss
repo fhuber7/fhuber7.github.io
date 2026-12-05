@@ -375,3 +375,11 @@ ul.student-pubs {
     border-color: transparent;
   }
 }
+
+// Navbar: slightly tighter spacing between menu items, so "awards & rankings" fits on one line next to the name
+@media (min-width: 576px) {
+  #navbar.navbar-expand-sm .navbar-nav .nav-link {
+    padding-left: 0.35rem;
+    padding-right: 0.35rem;
+  }
+}

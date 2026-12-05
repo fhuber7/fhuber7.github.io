@@ -1,6 +1,6 @@
 ---
 layout: page
-title: awards
+title: awards & rankings
 permalink: /awards/
 description: Awards and rankings.
 nav: true
