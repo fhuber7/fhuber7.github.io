@@ -15,7 +15,7 @@ nav_order: 5
 
 <div class="student-grid student-grid-current">
 {%- for s in current %}
-<div class="student-card">
+<div class="student-card{% if s.pubs.size > 1 %} student-card-tall{% endif %}">
 <div class="student-name">{% if s.website %}<a href="{{ s.website }}">{{ s.name }}</a>{% else %}{{ s.name }}{% endif %}</div>
 <div class="student-meta">PhD student{% if s.since %} since {{ s.since }}{% endif %}</div>
 {% if s.position %}<div class="student-position"><i class="fa-solid fa-briefcase"></i> {{ s.position }}</div>{% endif %}

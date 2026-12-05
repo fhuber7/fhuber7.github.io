@@ -278,7 +278,11 @@ a.rank-tile:hover {
 
 .student-grid-current {
   grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr));
-  align-items: start; // cards with only a name stay small
+
+  // a card with two or more publications takes two rows, so the shorter cards stack beside it
+  .student-card-tall {
+    grid-row: span 2;
+  }
 }
 
 .student-card {
