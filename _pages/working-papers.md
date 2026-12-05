@@ -14,6 +14,7 @@ nav_order: 2
 - **Beware of Large Shocks! A Non-Parametric Structural Inflation Model**, with E. Bobeica, S. Holton and C.M. Hernández (revision requested, International Economic Review). [ECB Working Paper 3052](https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp3052~d9937e701b.en.pdf)
 - **General Seemingly Unrelated Local Projections**, with C. Matthes and M. Pfarrhofer (revision requested, International Economic Review). [arXiv:2410.17105](https://arxiv.org/abs/2410.17105)
 - **Risky Oil: It's All in the Tails**, with C. Baumeister and M. Marcellino (revision requested, Journal of Economic Dynamics and Control). [CEPR DP 19129](https://cepr.org/publications/dp19129)
+{: .ref-list}
 
 ## Selected working papers and work in progress
 
@@ -24,3 +25,4 @@ nav_order: 2
 - **Oil, Inflation Expectations, and Household Characteristics: A Nonlinear Heterogeneous Agent VAR Approach**, with C. Baumeister, P. Frank and G. Koop (draft coming soon)
 - <span id="wp-sums-simple-functions"></span>**Bayesian Nonlinear Regression Using Sums of Simple Functions**. [arXiv:2312.01881](https://arxiv.org/abs/2312.01881)
 - **Hawks vs. Doves: ECB's Monetary Policy in Light of the Fed's Policy Stance**, with N. Hauzenberger and T. Zörner. [OeNB Working Paper 252](https://www.oenb.at/dam/jcr:e87e5ea2-ceee-44f5-bce9-bcb0536ac1ae/wp-252.pdf)
+{: .ref-list}

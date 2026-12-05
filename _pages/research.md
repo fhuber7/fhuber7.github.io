@@ -22,7 +22,7 @@ This project studies how aggregate shocks propagate to households, firms and reg
 
 ### High-dimensional statistical learning: New methods to advance economic and sustainability policies
 
-<span class="project-sum">€1,985,663</span> · PI (together with colleagues from WU, TU Wien, WIFO) · 2019–2024 · Zukunftskolleg of the Austrian Science Fund (FWF), project ZK 35 · <em>concluded</em>
+<span class="project-sum">€1,985,663</span> · PI (together with colleagues from WU, TU Wien, WIFO) · 2019–2024 · Zukunftskolleg of the Austrian Science Fund (FWF), project ZK&nbsp;35 · <em>concluded</em>
 {: .project-meta}
 
 Socioeconomic data have become ever larger and more complex, while the methods used to inform policy makers still focus on small to medium-sized datasets. This Zukunftskolleg brought together Bayesian econometrics, statistical model checking and machine learning to build tools for big data in economics and the social sciences, with particular attention to measuring uncertainty and producing density forecasts. The new methods were applied to policy questions such as the effects of economic uncertainty on income inequality and the links between greenhouse gas emissions and the macroeconomy.

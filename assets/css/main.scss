@@ -383,3 +383,43 @@ ul.student-pubs {
     padding-right: 0.35rem;
   }
 }
+
+// Active menu item: colour only. The theme also makes it bolder, which widens it and shifts the menu from page to page.
+#navbar.navbar-light .navbar-nav .nav-item.active > .nav-link {
+  font-weight: inherit;
+}
+
+// Justified text (Blocksatz) with hyphenation for running text on all pages. Not on phones (lines next to the
+// portrait get too short), not in reference lists (titles, author lists), not in the narrow cards.
+@media (min-width: 768px) {
+  .post article {
+    p,
+    li {
+      text-align: justify;
+      -webkit-hyphens: auto;
+      hyphens: auto;
+    }
+
+    // reference lists (publications, working papers, project publications) and the funding meta lines stay left-aligned
+    ol.bibliography li,
+    ul.ref-list li,
+    ul.project-pubs li,
+    p.project-meta,
+    .student-card li,
+    .award-card li {
+      text-align: left;
+    }
+
+    .title,
+    .author,
+    .student-name,
+    .award-title,
+    h1,
+    h2,
+    h3,
+    h4 {
+      -webkit-hyphens: manual;
+      hyphens: manual;
+    }
+  }
+}
