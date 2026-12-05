@@ -30,7 +30,7 @@ nav_order: 5
 <div class="student-grid">
 {%- for s in former %}
 <div class="student-card">
-<div class="student-name">{% if s.website %}<a href="{{ s.website }}">{{ s.name }}</a>{% else %}{{ s.name }}{% endif %}{% if s.website_label %} <span class="student-note">({{ s.website_label }})</span>{% endif %}</div>
+<div class="student-name">{% if s.website %}<a href="{{ s.website }}">{{ s.name }}</a>{% else %}{{ s.name }}{% endif %}</div>
 <div class="student-meta">PhD, {{ s.university }}, {{ s.year }}</div>
 <div class="student-thesis">{{ s.thesis }}</div>
 <div class="student-position"><i class="fa-solid fa-briefcase"></i> {{ s.position }}</div>
