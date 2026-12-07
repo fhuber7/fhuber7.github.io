@@ -594,6 +594,156 @@ p.cv-current-students {
   }
 }
 
+// Code page (_pages/code.md, content in _data/code.yml): note box, cards per package with journal badge and link buttons.
+// Section headings and the section links reuse the CV page's .cv-section and .cv-toc.
+.code-lead {
+  font-size: 1.05rem;
+}
+
+.code-note {
+  display: flex;
+  gap: 0.7rem;
+  align-items: flex-start;
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: var(--global-text-color-light);
+  padding: 0.65rem 0.9rem;
+  margin: 0.4rem 0 1.2rem;
+  border-radius: 0.3rem;
+  background-color: color-mix(in srgb, var(--global-theme-color) 7%, transparent);
+
+  i {
+    color: var(--global-theme-color);
+    margin-top: 0.2rem;
+  }
+}
+
+h3.code-group {
+  display: flex;
+  align-items: baseline;
+  font-size: 1.08rem;
+  font-weight: 600;
+  margin: 1.6rem 0 0.75rem;
+  scroll-margin-top: 4.5rem;
+
+  i {
+    width: 1.6rem;
+    font-size: 0.9rem;
+    color: var(--global-theme-color);
+  }
+}
+
+h2.code-section-repl + h3.code-group {
+  margin-top: 0.4rem;
+}
+
+.code-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(21rem, 100%), 1fr)); // one column on narrow phones
+  gap: 0.75rem;
+}
+
+.code-card {
+  display: flex;
+  flex-direction: column;
+  padding: 0.75rem 0.9rem 0.8rem;
+  border: 1px solid var(--global-divider-color);
+  border-left: 4px solid var(--global-theme-color);
+  border-radius: 0.3rem;
+  line-height: 1.4;
+}
+
+.code-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.35rem;
+}
+
+.code-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.4;
+  padding: 0.05rem 0.5rem;
+  border-radius: 0.25rem;
+  background-color: var(--global-theme-color);
+  color: var(--global-bg-color);
+}
+
+.code-year {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--global-theme-color);
+}
+
+.code-name {
+  font-weight: 700;
+  font-size: 1.02rem;
+  line-height: 1.3;
+}
+
+.code-tagline {
+  font-weight: 400;
+  color: var(--global-text-color-light);
+  margin-left: 0.3rem;
+}
+
+.code-with {
+  font-size: 0.85rem;
+  color: var(--global-text-color-light);
+  margin: 0.15rem 0 0.4rem;
+}
+
+.code-text {
+  font-size: 0.9rem;
+  margin-bottom: 0.65rem;
+}
+
+// buttons sit at the bottom of the card, so they line up across a row
+.code-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: auto;
+}
+
+a.code-btn {
+  font-size: 0.78rem;
+  line-height: 1.3;
+  padding: 0.2rem 0.65rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.25rem;
+  color: var(--global-text-color) !important;
+  text-decoration: none !important;
+
+  &:hover {
+    border-color: var(--global-theme-color);
+    color: var(--global-theme-color) !important;
+  }
+
+  i {
+    margin-right: 0.2rem;
+  }
+}
+
+a.code-btn.code-btn-main {
+  border-color: var(--global-theme-color);
+  background-color: var(--global-theme-color);
+  color: var(--global-bg-color) !important;
+
+  &:hover {
+    filter: brightness(1.1);
+  }
+}
+
+.code-card-package {
+  padding: 0.95rem 1.1rem 1rem;
+
+  .code-name {
+    font-size: 1.2rem;
+  }
+}
+
 // Navbar: slightly tighter spacing between menu items, so "awards & rankings" fits on one line next to the name
 @media (min-width: 576px) {
   #navbar.navbar-expand-sm .navbar-nav .nav-link {

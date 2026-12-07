@@ -1,0 +1,196 @@
+# Software and replication code, rendered by _pages/code.md (cards, styles in assets/css/main.scss, "Code page").
+# packages: R packages. groups: replication code by theme; within a group, newest first.
+# Entry fields: name, with (co-authors), abbr (journal badge, as in papers.bib), year, optional status (e.g. "online
+# first", shown after the year), bibkey (links to /publications/#bibkey), doi, repo (GitHub), text (markdown).
+
+packages:
+  - name: BGVAR
+    tagline: Bayesian Global Vector Autoregressions in R
+    with: M. Böck and M. Feldkircher
+    text: >-
+      R toolbox for fast and easy estimation of Bayesian GVAR models. Includes several priors, stochastic volatility,
+      and functions for forecasting and structural analysis.
+    abbr: JSS
+    year: "2022"
+    bibkey: Boeck2022bgvar
+    doi: 10.18637/jss.v104.i09
+    cran: https://cran.r-project.org/package=BGVAR
+    vignette: https://cran.r-project.org/web/packages/BGVAR/vignettes/examples.html
+    repo: https://github.com/mboeck11/BGVAR
+
+groups:
+  - title: Machine learning and nonparametric models
+    icon: fa-solid fa-diagram-project
+    entries:
+      - name: Factor-augmented BART VARs
+        with: T. Clark and G. Koop
+        abbr: JBES
+        year: "2026"
+        status: online first
+        bibkey: Clark2026a
+        doi: 10.1080/07350015.2026.2703238
+        repo: https://github.com/fhuber7/fbart-replication
+        text: >-
+          Flexible Bayesian VAR augmented with nonlinear BART-based factors and stochastic volatility, featuring
+          sign-identified structural analysis. Ships the factorBART R package plus precomputed caches so all figures
+          regenerate in seconds.
+      - name: TVP-BART VARs
+        with: N. Hauzenberger, G. Koop and J. Mitchell
+        abbr: AoAS
+        year: "2026"
+        bibkey: Huber2026bayesian
+        doi: 10.1214/26-AOAS2217
+        repo: https://github.com/fhuber7/replication-archive/tree/main/TVP_BART_replication
+        text: >-
+          Semiparametric TVP-VAR in which time-varying coefficients and error covariances are driven by Bayesian
+          Additive Regression Trees (BART).
+      - name: Gaussian Process VARs
+        with: N. Hauzenberger, M. Marcellino and N. Petz
+        abbr: JBES
+        year: "2025"
+        bibkey: Hauzenberger2025gaussian
+        doi: 10.1080/07350015.2024.2322089
+        repo: https://github.com/fhuber7/replication-archive/tree/main/GPVAR_replication
+        text: >-
+          Nonparametric VAR with Gaussian-process conditional means, equation-wise stochastic volatility, and
+          horseshoe-shrunk structural covariance.
+      - name: Bayesian Nonparametric VARs
+        with: G. Koop
+        abbr: JAE
+        year: "2024"
+        bibkey: Huber2024fast
+        doi: 10.1002/jae.3087
+        repo: https://github.com/fhuber7/replication-archive/tree/main/BNPVAR_replication
+        text: >-
+          Bayesian VARs with Dirichlet-process mixture shocks and optional idiosyncratic stochastic volatility.
+      - name: Forecasting US Inflation using Bayesian Nonparametric Models
+        with: T. Clark, G. Koop and M. Marcellino
+        abbr: AoAS
+        year: "2024"
+        bibkey: Clark2024forecasting
+        doi: 10.1214/23-aoas1841
+        repo: https://github.com/fhuber7/replication-archive/tree/main/SubspaceInflation_replication
+        text: >-
+          Inflation forecasting with GP-subspace, BART, and UCSV specifications under Dirichlet-process mixture shocks.
+      - name: Investigating Growth-at-Risk Using a Multicountry Non-parametric Quantile Factor Model
+        with: T. Clark, G. Koop, M. Marcellino and M. Pfarrhofer
+        abbr: JBES
+        year: "2024"
+        bibkey: Clark2024investigating
+        doi: 10.1080/07350015.2024.2310020
+        repo: https://github.com/mpfarrho/qf-bart
+        text: >-
+          The QF-BART model for jointly estimating quantiles of GDP growth across multiple countries.
+      - name: BART-based VARs
+        with: T. Clark, G. Koop, M. Marcellino and M. Pfarrhofer
+        abbr: IER
+        year: "2023"
+        bibkey: Clark2023tail
+        doi: 10.1111/iere.12619
+        repo: https://github.com/fhuber7/replication-archive/tree/main/mixBART_replication
+        text: >-
+          Various BART-based VAR versions (BART, mixBART, flexBART, fullBART) with factor stochastic volatility.
+      - name: Nowcasting in a Pandemic using Non-Parametric Mixed-frequency VARs
+        with: G. Koop, M. Pfarrhofer, L. Onorante and J. Schreiner
+        abbr: JoE
+        year: "2023"
+        bibkey: Huber2023nowcasting
+        doi: 10.1016/j.jeconom.2020.11.006
+        repo: https://github.com/mpfarrho/mf-bavart
+        text: >-
+          Estimates the mixed-frequency BAVART model and more general BART-based VARs via an SVD-based algorithm with
+          mixture state-equations.
+
+  - title: Time-varying parameters and regime changes
+    icon: fa-solid fa-wave-square
+    entries:
+      - name: Fast and Flexible Bayesian Inference in Time-Varying Parameter Regression Models
+        with: N. Hauzenberger, G. Koop and L. Onorante
+        abbr: JBES
+        year: "2022"
+        bibkey: Hauzenberger2022fast
+        doi: 10.1080/07350015.2021.1990772
+        repo: https://github.com/fhuber7/replication-archive/tree/main/TVPSVD_replication
+        text: >-
+          SVD-based fast sampler for TVP regressions with sparse-mixture g-prior on the coefficients.
+      - name: Dynamic Shrinkage in Time-Varying Parameter Stochastic Volatility in Mean Models
+        with: M. Pfarrhofer
+        abbr: JAE
+        year: "2021"
+        bibkey: Huber2021dynamic
+        doi: 10.1002/jae.2804
+        repo: https://github.com/mpfarrho/svm-tvp-ds
+        text: >-
+          Stochastic volatility in mean models with time-varying parameters and dynamic shrinkage priors (dynamic
+          horseshoe and alternatives), illustrated on US CPI inflation.
+      - name: Inducing Sparsity and Shrinkage in Time-Varying Parameter Models
+        with: G. Koop and L. Onorante
+        abbr: JBES
+        year: "2021"
+        bibkey: Huber2021inducing
+        doi: 10.1080/07350015.2020.1713796
+        repo: https://github.com/fhuber7/replication-archive/tree/main/SAVS_TVP_VARs_replication
+        text: >-
+          TVP-VAR with global-local shrinkage priors (Horseshoe, LASSO, Normal-Gamma, SSVS, Dirichlet-Laplace) and SAVS
+          post-processing for exact sparsification of time-varying coefficients.
+      - name: "Should I Stay or Should I Go? A Latent Threshold Approach to Large-scale Mixture Innovation Models"
+        with: G. Kastner and M. Feldkircher
+        abbr: JAE
+        year: "2019"
+        bibkey: Huber2019should
+        doi: 10.1002/jae.2680
+        repo: https://github.com/fhuber7/replication-archive/tree/main/ThreshTVP_replication
+        text: >-
+          Latent-threshold TVP-VAR with stochastic volatility; includes the `threshtvp` R package source.
+      - name: "Threshold Cointegration in International Exchange Rates: A Bayesian Approach"
+        with: T. O. Zörner
+        abbr: IJF
+        year: "2019"
+        bibkey: Huber2019threshold
+        doi: 10.1016/j.ijforecast.2018.07.012
+        repo: https://github.com/fhuber7/replication-archive/tree/main/TBVECM_replication
+        text: >-
+          Estimates a three-regime threshold Bayesian vector error correction model (TBVECM).
+
+  - title: Shrinkage in large VARs
+    icon: fa-solid fa-layer-group
+    entries:
+      - name: Subspace Shrinkage in Conjugate Bayesian Vector Autoregressions
+        with: G. Koop
+        abbr: JAE
+        year: "2023"
+        bibkey: Huber2023subspace
+        doi: 10.1002/jae.2966
+        repo: https://github.com/fhuber7/replication-archive/tree/main/SubspaceVAR_replication
+        text: >-
+          Conjugate matrix-Normal / Inverse-Wishart VAR with a convex combination of a Minnesota prior and a
+          principal-component subspace projection.
+      - name: Approximate Bayesian Inference and Forecasting in Huge-dimensional Multi-country VARs
+        with: M. Feldkircher, G. Koop and M. Pfarrhofer
+        abbr: IER
+        year: "2022"
+        bibkey: Feldkircher2022approximate
+        doi: 10.1111/iere.12577
+        repo: https://github.com/fhuber7/replication-archive/tree/main/PVAR_IRGA_replication
+        text: >-
+          Implements the Integrated Rotated Gaussian Approximation (IRGA) strategy for very large multi-country VARs
+          combining Horseshoe-prior MCMC with VAMP.
+      - name: Combining Shrinkage and Sparsity in Conjugate Vector Autoregressive Models
+        with: N. Hauzenberger and L. Onorante
+        abbr: JAE
+        year: "2021"
+        bibkey: Hauzenberger2021combining
+        doi: 10.1002/jae.2807
+        repo: https://github.com/fhuber7/replication-archive/tree/main/SparseVAR_replication
+        text: >-
+          Conjugate Bayesian VAR with Minnesota dummy-observation priors and SAVS post-processing sparsification.
+      - name: Adaptive Shrinkage in Bayesian Vector Autoregressive Models
+        with: M. Feldkircher
+        abbr: JBES
+        year: "2019"
+        bibkey: Huber2019adaptive
+        doi: 10.1080/07350015.2016.1256217
+        repo: https://github.com/fhuber7/replication-archive/tree/main/NGVAR_replication
+        text: >-
+          Estimates a VAR with a hierarchical Normal-Gamma shrinkage prior (and alternative priors) on the
+          autoregressive coefficients with stochastic volatility.
