@@ -499,6 +499,16 @@ ol.cv-timeline {
 
 .cv-title {
   font-weight: 600;
+
+  // names with a website link (doctoral supervision) in the normal text colour, green only on hover
+  a {
+    color: var(--global-text-color) !important;
+
+    &:hover {
+      color: var(--global-theme-color) !important;
+      text-decoration: none;
+    }
+  }
 }
 
 .cv-org {
