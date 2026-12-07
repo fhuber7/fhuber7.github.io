@@ -380,6 +380,220 @@ ul.student-pubs {
   }
 }
 
+// CV page (_pages/cv.md, content in _data/cv.yml): lead line, section links, timelines with the years on the left.
+.cv-header {
+  margin-bottom: 0.5rem;
+}
+
+.cv-lead {
+  font-size: 1.12rem;
+  margin-bottom: 0.6rem;
+}
+
+.cv-interests {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-bottom: 1.1rem;
+}
+
+.cv-toc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 0.4rem;
+  padding: 0.6rem 0;
+  border-top: 1px solid var(--global-divider-color);
+  border-bottom: 1px solid var(--global-divider-color);
+
+  a {
+    font-size: 0.82rem;
+    padding: 0.12rem 0.6rem;
+    border-radius: 999px;
+    background-color: color-mix(in srgb, var(--global-theme-color) 10%, transparent);
+    color: var(--global-text-color) !important;
+    text-decoration: none !important;
+
+    &:hover {
+      background-color: var(--global-theme-color);
+      color: var(--global-bg-color) !important;
+    }
+  }
+}
+
+h2.cv-section {
+  display: flex;
+  align-items: baseline;
+  font-size: 1.4rem;
+  margin: 2.4rem 0 1.1rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--global-divider-color);
+  scroll-margin-top: 4.5rem; // keeps the heading clear of the fixed navbar when jumping to it
+
+  i {
+    flex: 0 0 auto;
+    width: 2rem;
+    font-size: 1.05rem;
+    color: var(--global-theme-color);
+  }
+
+  .cv-muted {
+    font-size: 1rem;
+    margin-left: 0.4rem;
+  }
+}
+
+.cv-muted {
+  color: var(--global-text-color-light);
+  font-weight: 400;
+}
+
+ol.cv-timeline {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.cv-item {
+  display: grid;
+  grid-template-columns: 7.6rem 1fr;
+  column-gap: 1.1rem;
+}
+
+.cv-date {
+  text-align: right;
+  font-size: 0.88rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  color: var(--global-theme-color);
+  padding-top: 0.12rem;
+}
+
+// the vertical line runs along the left edge of the entries; the marker sits on it (filled = current)
+.cv-body {
+  position: relative;
+  padding: 0 0 1rem 1.3rem;
+  border-left: 2px solid var(--global-divider-color);
+  line-height: 1.4;
+
+  &::before {
+    content: "";
+    position: absolute;
+    left: -7px;
+    top: 0.38rem;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 2px solid var(--global-theme-color);
+    background-color: var(--global-bg-color);
+  }
+}
+
+.cv-item:last-child .cv-body {
+  padding-bottom: 0.2rem;
+}
+
+.cv-current .cv-body::before {
+  background-color: var(--global-theme-color);
+}
+
+.cv-title {
+  font-weight: 600;
+}
+
+.cv-org {
+  font-size: 0.92rem;
+  color: var(--global-text-color-light);
+
+  em {
+    color: inherit;
+  }
+}
+
+.cv-talk + .cv-talk {
+  margin-top: 0.55rem;
+}
+
+.cv-ongoing {
+  font-size: 0.78rem;
+  padding: 0.02rem 0.45rem;
+  border: 1px solid var(--global-theme-color);
+  border-radius: 999px;
+  color: var(--global-theme-color);
+}
+
+p.cv-more {
+  font-size: 0.85rem;
+  color: var(--global-text-color-light);
+  margin: 0.6rem 0 0;
+}
+
+p.cv-current-students {
+  margin-bottom: 0.9rem;
+
+  span {
+    display: inline-block;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--global-bg-color);
+    background-color: var(--global-theme-color);
+    border-radius: 999px;
+    padding: 0.05rem 0.55rem;
+    margin-right: 0.5rem;
+  }
+}
+
+// Rankings on the CV: the tiles of the awards page, a little smaller, one row per source
+.cv-rank-group {
+  margin-bottom: 1rem;
+
+  .rank-tiles {
+    margin-top: 0.35rem;
+  }
+
+  .rank-tile {
+    width: 9.75rem;
+    padding: 0.45rem 0.7rem;
+
+    .rank-number {
+      font-size: 1.45rem;
+    }
+  }
+}
+
+.cv-rank-source {
+  font-weight: 600;
+
+  span {
+    font-weight: 400;
+    font-size: 0.85rem;
+    color: var(--global-text-color-light);
+    margin-left: 0.5rem;
+  }
+}
+
+// Scholar totals are counts, not ranks: no "#"
+.rank-tile.stat-tile .rank-number::before {
+  content: none;
+}
+
+// phones: narrower year column, years may wrap
+@media (max-width: 575.98px) {
+  .cv-item {
+    grid-template-columns: 4.4rem 1fr;
+    column-gap: 0.7rem;
+  }
+
+  .cv-date {
+    white-space: normal;
+    font-size: 0.8rem;
+  }
+
+  .cv-body {
+    padding-left: 1rem;
+  }
+}
+
 // Navbar: slightly tighter spacing between menu items, so "awards & rankings" fits on one line next to the name
 @media (min-width: 576px) {
   #navbar.navbar-expand-sm .navbar-nav .nav-link {
@@ -410,7 +624,8 @@ ul.student-pubs {
     ul.project-pubs li,
     p.project-meta,
     .student-card li,
-    .award-card li {
+    .award-card li,
+    ol.cv-timeline li {
       text-align: left;
     }
 
@@ -418,6 +633,7 @@ ul.student-pubs {
     .author,
     .student-name,
     .award-title,
+    .cv-title,
     h1,
     h2,
     h3,

@@ -1,0 +1,144 @@
+# CV content, rendered by _pages/cv.md (timeline layout; styles in assets/css/main.scss, "CV page").
+# Awards come from _data/awards.yml, rankings from _data/rankings.yml, the top 10 publications from papers.bib
+# (selected = {true}), doctoral supervision from _data/phd_students.yml. Only what lives nowhere else is kept here.
+# Entries: from, to (omit "to" for current roles), title, org (markdown allowed, e.g. *Journal*).
+
+lead: "Full Professor of Empirical Macroeconomics and Head of the Department of Economics, University of Salzburg"
+
+interests: ["Economic forecasting", "Bayesian econometrics", "Machine learning", "Empirical macroeconomics"]
+
+positions:
+  - { from: "2018", title: "Full Professor of Empirical Macroeconomics", org: "University of Salzburg" }
+  - { from: "2022", to: "2026", title: "Senior Researcher", org: "International Institute for Applied Systems Analysis (IIASA)" }
+  - { from: "2017", to: "2018", title: "Research Associate", org: "Department of Economics, Masaryk University" }
+  - { from: "2016", to: "2018", title: "Assistant Professor", org: "Department of Economics, WU Vienna" }
+  - { from: "2014", to: "2015", title: "Economist", org: "Foreign Research Division, Oesterreichische Nationalbank (OeNB)" }
+
+education:
+  - { from: "2017", single: true, title: "Habilitation (*venia docendi*) in Economics", org: "WU Vienna" }
+  - { from: "2013", to: "2014", title: "PhD in Economics", org: "WU Vienna" }
+  - { from: "2011", to: "2013", title: "MSc in Economics", org: "WU Vienna" }
+  - { from: "2008", to: "2011", title: "BSc in Economics", org: "WU Vienna" }
+
+editorial:
+  - { from: "2026", title: "Associate Editor", org: "*Journal of Applied Econometrics*" }
+  - { from: "2025", title: "Associate Editor", org: "*International Journal of Forecasting*" }
+  - { from: "2023", to: "2025", title: "Associate Editor", org: "*Macroeconomic Dynamics*" }
+  - { from: "2019", to: "2022", title: "Associate Editor", org: "*Empirical Economics*" }
+  - { from: "2019", to: "2021", title: "Associate Editor", org: "*International Economics*" }
+
+affiliations:
+  - { from: "2025", title: "Research Fellow", org: "BAFFI Centre on Economics, Finance and Regulation, Bocconi University" }
+  - { from: "2021", title: "Scientific Expert", org: "Economic Nowcasting Group, Joint Research Centre of the European Commission" }
+  - { from: "2023", to: "2025", title: "Scientific Consultant", org: "Prices & Costs Division, DG Economics, European Central Bank" }
+  - { from: "2016", to: "2023", title: "Scientific Consultant", org: "Foreign Research Division, Oesterreichische Nationalbank (OeNB)" }
+
+service:
+  - { from: "2026", title: "Head of Department", org: "Department of Economics, University of Salzburg" }
+  - { from: "2022", title: "Speaker of the Full Professors", org: "Department of Economics, University of Salzburg" }
+  - { from: "2022", title: "Head of the Curricular Commission Economics & Business", org: "University of Salzburg" }
+  - { from: "2022", title: "Substitute Member of the Senate", org: "University of Salzburg" }
+  - { from: "2019", title: "Board Member", org: "Austrian Economic Association (NOeG)" }
+  - { from: "2019", title: "Board Member and Treasurer", org: "Österreichische Gesellschaft für Europaforschung (ECSA Austria)" }
+  - { from: "2022", to: "2026", title: "Deputy Head of Department", org: "Department of Economics, University of Salzburg" }
+  - { from: "2023", to: "2024", title: "Member of the Scientific Committee", org: "International Association for Applied Econometrics" }
+  - { from: "2018", to: "2021", title: "Deputy Director", org: "Salzburg Centre of European Union Studies, University of Salzburg" }
+
+# Google Scholar totals (the per-paper counts are in _data/citations.yml); update together with rankings.yml.
+scholar:
+  as_of: "November 2026"
+  url: "https://scholar.google.com/citations?user=-h_4GLkAAAAJ"
+  stats:
+    - { value: "3,293", label: "Citations" }
+    - { value: "2,645", label: "Citations since 2021" }
+    - { value: "31", label: "h-index" }
+    - { value: "68", label: "i10-index" }
+
+# Same five projects as the funding page (_pages/research.md); ongoing: true gets the filled marker.
+funding:
+  - from: "2026"
+    to: "2029"
+    ongoing: true
+    title: "Exploring the Macro-to-Micro Propagation of Aggregate Shocks: The Role of Nonlinearities and Heterogeneity"
+    role: "PI"
+    amount: "~€288,000"
+    funder: "Jubiläumsfonds der Oesterreichischen Nationalbank (OeNB)"
+  - from: "2019"
+    to: "2024"
+    title: "High-dimensional statistical learning: New methods to advance economic and sustainability policies"
+    role: "PI (together with colleagues from WU, TU Wien, WIFO)"
+    amount: "€1,985,663"
+    funder: "Zukunftskolleg, Austrian Science Fund (FWF)"
+  - from: "2020"
+    to: "2023"
+    title: "Between fostering and limiting central bank independence: The impact of constitutional court decisions"
+    role: "PI"
+    amount: "€118,000"
+    funder: "Jubiläumsfonds der Oesterreichischen Nationalbank (OeNB)"
+  - from: "2019"
+    to: "2022"
+    title: "The impact of fiscal policy on the term structure of interest rates within the Eurozone"
+    role: "Co-PI (with Manfred M. Fischer, WU)"
+    amount: "€195,000"
+    funder: "Jubiläumsfonds der Oesterreichischen Nationalbank (OeNB)"
+  - from: "2018"
+    to: "2019"
+    title: "Modeling and forecasting exchange rates in a unified econometric framework"
+    role: "PI"
+    amount: "€150,000"
+    funder: "Jubiläumsfonds der Oesterreichischen Nationalbank (OeNB)"
+
+# Selected talks, last five years. Venues: markdown, institution or conference in italics.
+talks:
+  - year: "2025"
+    items:
+      - title: "Oil, inflation expectations and household heterogeneity"
+        venues:
+          - "Workshop on Machine Learning in Macroeconomics, *European Central Bank*"
+          - "Economics Research Seminar, *Bank of Canada*"
+          - "New Methods Seminar, *Bank of England*"
+  - year: "2024"
+    items:
+      - title: "Predictive Density Combination Using Bayesian Machine Learning"
+        venues:
+          - "BART Reading Group, *University of Texas at Dallas*"
+          - "Research Seminar in Economics and Statistics, *Karlsruhe Institute of Technology*"
+      - title: "Beware of large shocks! A non-parametric structural inflation model"
+        venues:
+          - "Research Seminar, DG Economics, *European Central Bank*"
+  - year: "2023"
+    items:
+      - title: "Bayesian nonlinear regression using sums of simple functions"
+        venues:
+          - "Econometrics Research Seminar, *Queen Mary University of London*"
+          - "Time Series Research Seminar Series, *Bocconi University*"
+      - title: "Forecasting US inflation using Bayesian nonparametric models"
+        venues:
+          - "DG Economics Research Seminar, *European Central Bank*"
+      - title: "Coarsened Bayesian VARs"
+        venues:
+          - "Econometrics Research Seminar Series, *University of Glasgow*"
+      - title: "Mis-specification in multivariate time series models"
+        venues:
+          - "Economics Research Seminar, *University of Strathclyde*"
+  - year: "2022"
+    items:
+      - title: "Bayesian Modeling of TVP-VARs Using Regression Trees"
+        venues:
+          - "Research Seminar, *Xiamen University*"
+          - "*Computational Finance & Econometrics conference*"
+      - title: "Gaussian process vector autoregressions and macroeconomic uncertainty"
+        venues:
+          - "Research workshop, *Joint Research Centre (JRC) of the European Commission*"
+      - title: "Inflation forecasting using Bayesian nonparametrics"
+        venues:
+          - "*International Institute of Forecasters*"
+  - year: "2021"
+    items:
+      - title: "Subspace Shrinkage in Conjugate Bayesian Vector Autoregressions"
+        venues:
+          - "*Computational Finance & Econometrics conference*"
+      - title: "Tail Forecasting with Bayesian Multivariate Regression Trees"
+        venues:
+          - "11th ECB workshop on forecasting techniques, *European Central Bank*"
+          - "*Google Research Seminar*"

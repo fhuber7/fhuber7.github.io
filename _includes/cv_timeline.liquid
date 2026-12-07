@@ -1,0 +1,16 @@
+{% comment %}
+  One CV timeline (see _pages/cv.md). Parameter: entries, a list with from, to (omit for current roles),
+  single (true: show "from" only), title, org (markdown allowed). Current roles get the filled marker.
+{% endcomment %}
+<ol class="cv-timeline">
+{%- for e in include.entries %}
+{%- assign current = false %}{% unless e.to or e.single %}{% assign current = true %}{% endunless %}
+<li class="cv-item{% if current %} cv-current{% endif %}">
+<div class="cv-date">{{ e.from }}{% if e.to %}&thinsp;–&thinsp;{{ e.to }}{% elsif current %}&thinsp;–&thinsp;present{% endif %}</div>
+<div class="cv-body">
+<div class="cv-title">{{ e.title | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>
+{% if e.org %}<div class="cv-org">{{ e.org | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>{% endif %}
+</div>
+</li>
+{%- endfor %}
+</ol>
