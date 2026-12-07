@@ -17,7 +17,7 @@ This page collects software packages and replication code for my research, writt
 
 - **BART-based VARs** — R code for estimating various BART-based VAR versions (BART, mixBART, flexBART, fullBART) with factor stochastic volatility, as proposed in Clark, Huber, Koop, Marcellino and Pfarrhofer (2023, *International Economic Review*). [GitHub](https://github.com/fhuber7/replication-archive/tree/main/mixBART_replication).
 
-- **Factor-augmented BART VARs**, with T. Clark and G. Koop (*Journal of Business & Economic Statistics*, forthcoming; [DOI](https://doi.org/10.1080/07350015.2026.2703238)) — R code for a flexible Bayesian VAR augmented with nonlinear BART-based factors and stochastic volatility, featuring sign-identified structural analysis. Ships the factorBART R package plus precomputed caches so all figures regenerate in seconds. [GitHub](https://github.com/fhuber7/fbart-replication).
+- **Factor-augmented BART VARs**, with T. Clark and G. Koop (*Journal of Business & Economic Statistics*, online first; [DOI](https://doi.org/10.1080/07350015.2026.2703238)) — R code for a flexible Bayesian VAR augmented with nonlinear BART-based factors and stochastic volatility, featuring sign-identified structural analysis. Ships the factorBART R package plus precomputed caches so all figures regenerate in seconds. [GitHub](https://github.com/fhuber7/fbart-replication).
 
 - **Bayesian Nonparametric VARs** — R code for Bayesian VARs with Dirichlet-process mixture shocks and optional idiosyncratic stochastic volatility, as in Huber and Koop (2024, *Journal of Applied Econometrics*). [GitHub](https://github.com/fhuber7/replication-archive/tree/main/BNPVAR_replication).
 
@@ -25,7 +25,7 @@ This page collects software packages and replication code for my research, writt
 
 - **Gaussian Process VARs**, with N. Hauzenberger, M. Marcellino and N. Petz (*JBES*, 2025) — R code for a nonparametric VAR with Gaussian-process conditional means, equation-wise stochastic volatility, and horseshoe-shrunk structural covariance. [GitHub](https://github.com/fhuber7/replication-archive/tree/main/GPVAR_replication).
 
-- **TVP-BART VARs**, with N. Hauzenberger, G. Koop and J. Mitchell (*Annals of Applied Statistics*, forthcoming) — R code for a semiparametric TVP-VAR in which time-varying coefficients and error covariances are driven by Bayesian Additive Regression Trees (BART). [GitHub](https://github.com/fhuber7/replication-archive/tree/main/TVP_BART_replication).
+- **TVP-BART VARs**, with N. Hauzenberger, G. Koop and J. Mitchell (*Annals of Applied Statistics*, 2026; [DOI](https://doi.org/10.1214/26-AOAS2217)) — R code for a semiparametric TVP-VAR in which time-varying coefficients and error covariances are driven by Bayesian Additive Regression Trees (BART). [GitHub](https://github.com/fhuber7/replication-archive/tree/main/TVP_BART_replication).
 
 - **Nowcasting in a Pandemic using Non-Parametric Mixed-frequency VARs**, with G. Koop, M. Pfarrhofer, L. Onorante and J. Schreiner (*Journal of Econometrics*, 2023). Estimates the mixed-frequency BAVART model and more general BART-based VARs via an SVD-based algorithm with mixture state-equations. [GitHub](https://github.com/mpfarrho/mf-bavart).
 
