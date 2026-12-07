@@ -38,9 +38,9 @@ service:
   - { from: "2026", title: "Head of Department", org: "Department of Economics, University of Salzburg" }
   - { from: "2022", title: "Speaker of the Full Professors", org: "Department of Economics, University of Salzburg" }
   - { from: "2022", title: "Substitute Member of the Senate", org: "University of Salzburg" }
-  - { from: "2019", title: "Board Member", org: "Austrian Economic Association (NOeG)" }
-  - { from: "2019", title: "Board Member and Treasurer", org: "Österreichische Gesellschaft für Europaforschung (ECSA Austria)" }
   - { from: "2022", to: "2026", title: "Deputy Head of Department", org: "Department of Economics, University of Salzburg" }
+  - { from: "2019", to: "2026", title: "Board Member", org: "Austrian Economic Association (NOeG)" }
+  - { from: "2019", to: "2026", title: "Board Member and Treasurer", org: "Österreichische Gesellschaft für Europaforschung (ECSA Austria)" }
   - { from: "2022", to: "2025", title: "Head of the Curricular Commission Economics & Business", org: "University of Salzburg" }
   - { from: "2023", to: "2024", title: "Member of the Scientific Committee", org: "International Association for Applied Econometrics" }
   - { from: "2018", to: "2021", title: "Deputy Director", org: "Salzburg Centre of European Union Studies, University of Salzburg" }
