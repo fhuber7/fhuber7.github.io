@@ -1,4 +1,6 @@
-"""Refresh the Google Scholar citation counts shown next to the Bib button on /publications/.
+"""Refresh the Google Scholar citation counts shown next to the Bib button on /publications/, plus the profile
+totals (citations, h-index, i10-index, citations per year) behind the overview line on /publications/ and the
+Scholar tiles on /cv/.
 
 Usage (from the repository root):
     python3 bin/update_scholar_citations.py            # refresh _data/citations.yml
@@ -23,13 +25,32 @@ def norm(s):
     return re.sub(r"[^a-z0-9]", "", s.lower())
 
 
+def parse_totals(page):
+    """Citation table (all / recent) and the citations-per-year histogram of the profile's first page."""
+    out = {}
+    since = re.findall(r'<th class="gsc_rsb_sth">Since (\d{4})</th>', page)
+    for key, label in (("citations", "Citations"), ("h_index", "h-index"), ("i10_index", "i10-index")):
+        m = re.search(r'>' + label + r'</a></td><td class="gsc_rsb_std">(\d+)</td><td class="gsc_rsb_std">(\d+)</td>', page)
+        if m:
+            out[key], out[key + "_recent"] = int(m.group(1)), int(m.group(2))
+    if since:
+        out["recent_since"] = int(since[0])
+    years = {r: y for r, y in re.findall(r'<span class="gsc_g_t"[^>]*style="right:(\d+)px[^"]*">(\d{4})</span>', page)}
+    bars = {str(int(r) - 5): int(c) for r, c in
+            re.findall(r'class="gsc_g_a"[^>]*style="right:(\d+)px[^"]*"[^>]*><span class="gsc_g_al">(\d+)</span>', page)}
+    out["by_year"] = sorted(((int(y), bars.get(r, 0)) for r, y in years.items()))
+    return out
+
+
 def fetch_profile(user):
-    rows = []
+    rows, totals = [], {}
     for start in range(0, 1000, 100):
         url = f"https://scholar.google.com/citations?user={user}&hl=en&cstart={start}&pagesize=100"
         page = subprocess.run(["curl", "-s", "-A", UA, url], capture_output=True, text=True).stdout
         if re.search(r"captcha|unusual traffic", page, re.I):
             sys.exit("Google Scholar returned a CAPTCHA page; nothing changed. Try again later.")
+        if start == 0:
+            totals = parse_totals(page)
         found = 0
         for tr in re.findall(r'<tr class="gsc_a_tr">(.*?)</tr>', page, re.S):
             m = re.search(r'citation_for_view=([^"&]+)"[^>]*class="gsc_a_at">(.*?)</a>', tr)
@@ -45,7 +66,7 @@ def fetch_profile(user):
         if found < 100:
             break
         time.sleep(4)
-    return rows
+    return rows, totals
 
 
 def yq(s):
@@ -54,12 +75,22 @@ def yq(s):
 
 def main():
     user = re.search(r"^scholar_userid:\s*(\S+)", open(SOCIALS, encoding="utf-8").read(), re.M).group(1)
-    rows = fetch_profile(user)
-    if not rows:
-        sys.exit("No publications parsed from the Scholar profile; nothing changed.")
+    rows, totals = fetch_profile(user)
+    if not rows or "citations" not in totals:
+        sys.exit("No publications or citation totals parsed from the Scholar profile; nothing changed.")
     today = datetime.date.today().isoformat()
     lines = ["# Google Scholar citation counts, written by bin/update_scholar_citations.py.",
-             "metadata:", f"  last_updated: {yq(today)}", "papers:"]
+             "# metadata.profile feeds the overview line on /publications/ and the Scholar tiles on /cv/.",
+             "metadata:", f"  last_updated: {yq(today)}", "  profile:"]
+    for key in ("citations", "citations_recent", "h_index", "h_index_recent", "i10_index", "i10_index_recent", "recent_since"):
+        if key in totals:
+            lines.append(f"    {key}: {totals[key]}")
+    lines.append(f"    citations_display: {yq(format(totals['citations'], ','))}")
+    if "citations_recent" in totals:
+        lines.append(f"    citations_recent_display: {yq(format(totals['citations_recent'], ','))}")
+    lines.append("    by_year:")
+    lines += [f"      - {{ year: {y}, citations: {c} }}" for y, c in totals["by_year"]]
+    lines.append("papers:")
     for r in sorted(rows, key=lambda r: r["id"]):
         lines += [f"  {yq(r['id'])}:", f"    title: {yq(r['title'])}", f"    year: {yq(r['year'])}", f"    citations: {r['cites']}"]
     open(OUT, "w", encoding="utf-8").write("\n".join(lines) + "\n")

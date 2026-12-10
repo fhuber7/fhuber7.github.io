@@ -754,6 +754,119 @@ a.code-btn.code-btn-main {
   }
 }
 
+// Publications page: overview line under the title (_includes/pub_overview.liquid). A Google Scholar badge with
+// citations per year as small bars (tooltip on hover), then pill links to the other research profiles.
+.pub-overview {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0 0 1.4rem;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.8rem;
+    line-height: 1.2;
+    padding: 0.4rem 0.85rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 999px;
+    color: var(--global-text-color-light) !important;
+    text-decoration: none !important;
+    transition: all 0.18s;
+
+    &:hover {
+      color: var(--global-theme-color) !important;
+      border-color: var(--global-theme-color);
+      background-color: color-mix(in srgb, var(--global-theme-color) 8%, transparent);
+    }
+
+    i {
+      font-size: 0.95rem;
+    }
+  }
+
+  a.gs-profile {
+    gap: 0.55rem;
+    position: relative;
+  }
+}
+
+.gs-profile {
+  .gs-divider {
+    width: 1px;
+    height: 14px;
+    flex-shrink: 0;
+    background-color: var(--global-divider-color);
+  }
+
+  .gs-bars {
+    display: inline-flex;
+    align-items: flex-end;
+    height: 18px;
+    gap: 2.5px;
+  }
+
+  .gs-bar {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    width: 5px;
+    height: 18px;
+  }
+
+  .gs-bar-fill {
+    width: 100%;
+    border-radius: 1.5px 1.5px 0 0;
+    background-color: color-mix(in srgb, var(--global-theme-color) 55%, transparent);
+    transition: background-color 0.12s;
+  }
+
+  .gs-bar:hover .gs-bar-fill {
+    background-color: var(--global-theme-color);
+  }
+
+  .gs-readout {
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  // tooltip above the bar: year and citations
+  .gs-tip {
+    position: absolute;
+    bottom: calc(100% + 9px);
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 20;
+    padding: 3px 7px;
+    border-radius: 5px;
+    font-size: 0.75rem;
+    line-height: 1.2;
+    white-space: nowrap;
+    color: var(--global-bg-color);
+    background-color: var(--global-text-color);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.12s;
+
+    &::after {
+      content: "";
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      border: 4px solid transparent;
+      border-top-color: var(--global-text-color);
+    }
+  }
+
+  .gs-bar:hover .gs-tip {
+    opacity: 1;
+  }
+}
+
 // Navbar: slightly tighter spacing between menu items, so "awards & rankings" fits on one line next to the name
 @media (min-width: 576px) {
   #navbar.navbar-expand-sm .navbar-nav .nav-link {

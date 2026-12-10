@@ -45,16 +45,6 @@ service:
   - { from: "2023", to: "2024", title: "Member of the Scientific Committee", org: "International Association for Applied Econometrics" }
   - { from: "2018", to: "2021", title: "Deputy Director", org: "Salzburg Centre of European Union Studies, University of Salzburg" }
 
-# Google Scholar totals (the per-paper counts are in _data/citations.yml); update together with rankings.yml.
-scholar:
-  as_of: "November 2026"
-  url: "https://scholar.google.com/citations?user=-h_4GLkAAAAJ"
-  stats:
-    - { value: "3,293", label: "Citations" }
-    - { value: "2,645", label: "Citations since 2021" }
-    - { value: "31", label: "h-index" }
-    - { value: "68", label: "i10-index" }
-
 # Same five projects as the funding page (_pages/research.md); ongoing: true gets the filled marker.
 funding:
   - from: "2026"

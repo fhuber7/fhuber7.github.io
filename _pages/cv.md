@@ -8,7 +8,8 @@ nav_order: 7
 ---
 
 {% comment %}
-  Content: _data/cv.yml (positions, education, roles, service, Scholar totals, funding, talks), _data/awards.yml,
+  Content: _data/cv.yml (positions, education, roles, service, funding, talks), _data/awards.yml, Scholar totals from
+  _data/citations.yml (bin/update_scholar_citations.py),
   _data/rankings.yml, papers.bib (selected = {true}) and _data/phd_students.yml, so the CV stays in step with the
   other pages. Timeline markup: _includes/cv_timeline.liquid. Styles: assets/css/main.scss ("CV page").
 {% endcomment %}
@@ -50,12 +51,14 @@ nav_order: 7
 <p class="cv-more">Logos and details on the <a href="{{ '/awards/' | relative_url }}">awards &amp; rankings</a> page.</p>
 
 <h2 class="cv-section" id="cv-rankings"><i class="fa-solid fa-chart-line" aria-hidden="true"></i>Rankings and citations</h2>
+{%- assign gs = site.data.citations.metadata.profile %}
 <div class="cv-rank-group">
-<div class="cv-rank-source"><a href="{{ cv.scholar.url }}">Google Scholar</a><span>{{ cv.scholar.as_of }}</span></div>
+<div class="cv-rank-source"><a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}">Google Scholar</a><span>{{ site.data.citations.metadata.last_updated | date: "%B %Y" }}</span></div>
 <div class="rank-tiles">
-{%- for k in cv.scholar.stats %}
-<div class="rank-tile stat-tile"><span class="rank-number">{{ k.value }}</span><span class="rank-label">{{ k.label }}</span></div>
-{%- endfor %}
+<div class="rank-tile stat-tile"><span class="rank-number">{{ gs.citations_display }}</span><span class="rank-label">Citations</span></div>
+<div class="rank-tile stat-tile"><span class="rank-number">{{ gs.citations_recent_display }}</span><span class="rank-label">Citations since {{ gs.recent_since }}</span></div>
+<div class="rank-tile stat-tile"><span class="rank-number">{{ gs.h_index }}</span><span class="rank-label">h-index</span></div>
+<div class="rank-tile stat-tile"><span class="rank-number">{{ gs.i10_index }}</span><span class="rank-label">i10-index</span></div>
 </div>
 </div>
 {%- for r in site.data.rankings %}

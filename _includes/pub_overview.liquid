@@ -1,0 +1,26 @@
+{% comment %}
+  Overview line at the top of /publications/: a Google Scholar badge (icon, citations per year as small bars with
+  tooltips, total citations and h-index) and links to the other research profiles.
+  Numbers: _data/citations.yml, metadata.profile (refresh with bin/update_scholar_citations.py).
+  Parameter: years (number of bars, default 8).
+{% endcomment %}
+{%- assign gs = site.data.citations.metadata.profile -%}
+{%- assign n_years = include.years | default: 8 -%}
+{%- assign bars = gs.by_year | reverse | slice: 0, n_years | reverse -%}
+{%- assign max_c = 1 -%}
+{%- for b in bars %}{% if b.citations > max_c %}{% assign max_c = b.citations %}{% endif %}{% endfor -%}
+<nav class="pub-overview" aria-label="Research profiles">
+<a class="gs-profile" href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}" aria-label="Google Scholar ({{ gs.citations_display }} citations, h-index {{ gs.h_index }})" title="Google Scholar, as of {{ site.data.citations.metadata.last_updated | date: '%-d %B %Y' }}">
+<i class="ai ai-google-scholar" aria-hidden="true"></i><span class="gs-divider" aria-hidden="true"></span>
+<span class="gs-bars" aria-hidden="true">
+{%- for b in bars -%}
+{%- assign h = b.citations | times: 18.0 | divided_by: max_c | round | at_least: 2 -%}
+<span class="gs-bar"><span class="gs-tip">{{ b.year }} · {{ b.citations }} cites</span><span class="gs-bar-fill" style="height: {{ h }}px"></span></span>
+{%- endfor -%}
+</span>
+<span class="gs-readout">{{ gs.citations_display }} cites · h {{ gs.h_index }}</span>
+</a>
+<a href="https://orcid.org/{{ site.data.socials.orcid_id }}"><i class="ai ai-orcid" aria-hidden="true"></i> ORCID</a>
+<a href="{{ site.data.socials.repec.url }}"><i class="ai ai-ideas-repec" aria-hidden="true"></i> RePEc / IDEAS</a>
+<a href="https://www.researchgate.net/profile/{{ site.data.socials.research_gate_profile }}"><i class="ai ai-researchgate" aria-hidden="true"></i> ResearchGate</a>
+</nav>
